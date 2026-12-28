@@ -1,5 +1,325 @@
 [
  {
+  "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
+  "tieude": "Dự báo lợi nhuận ngành tiêu dùng – bán lẻ quý IV/2026: Gam màu sáng và ngoại lệ mang tên PNJ",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZTRVaTZnd1V6a19JV2c5MVRNUm5lVnNUZDUwZTFNTU9IQjViQ19ZU3QyWjJXY3lCSFJoNDdoMUJjdldTTGpzNHF1YkV4bk1aVUhqaHcxdXJjUHB3ZEZBOWMxVDhZRVMxeDhnRG1iY1JpUUh0Mnhpb0lKWDE1Q1pjSU0zLWg2VHVZY203ZWRwd1djUXNQekNxVHlCMHpGUHBLaFVTdTA0Z1FSa1BCWUtJNFRpX1otODA?oc=5",
+  "nguon": "Tạp chí Kinh tế chứng khoán Việt Nam",
+  "ngay": "2026-12-28T17:16:00+07:00",
+  "baocao": true
+ },
+ {
+  "nganh": "Hóa chất & Phân bón",
+  "tieude": "Chính thức công bố tên gọi Tập đoàn Hóa chất Quốc gia Việt Nam",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb1FGZGRFV2ZRdU5UYWI2aTR2cERkRFE0dGlRMHFkQkVaUXJzQzg4aF93TWhObGhBSXhrVXp1VGlFVXhMVGhsaHJwN3czNDhxQU1xaTJqVndUaTdMTkM1SkJQMHpoalNDZ3h5ZGJfQkg0SVBySmF0ZE4xd3U0MF84M0F2MjRPY0VoSzZ0NC1R?oc=5",
+  "nguon": "Vietnam.vn",
+  "ngay": "2026-12-28T17:06:04+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Hóa chất & Phân bón",
+  "tieude": "Vinachem đổi tên thành Tập đoàn Hóa chất Quốc gia Việt Nam",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLU00Wk5pLTdEOVViaFhhblNmQlJwOWk4UTh6bUU5R0hPc0NkSjNsOGx0X2FNM2U2Z2gtQlRJN0NPNnNvLWR1d0JZSlJPLUUxc0ZuTExDZVB5cGZUUDd6dWVSWWhIeXhHSXJSUEVIZjIwQXM5dHZsdE56dW5RZEREWWM4d2VIZnZBTC13bXFVU2lNaWJtOVlKVmJja2w4Rk1sUm5QVXNKWmg?oc=5",
+  "nguon": "Thuonghieucongluan.com.vn",
+  "ngay": "2026-12-28T16:57:28+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "BĐS nhà ở",
+  "tieude": "Nhóm cổ phiếu bất động sản bất ngờ giảm mạnh",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX3VTSjI2Q1QwWTd3TjNnZTJYMG5nTktIWnN2T3M2c282UDRVY3l0ZlIyMVJKbVJtQnJRSkJ6ODdGUG5hS2cxUnR2M2pHUDBHbE0zN2dnVHhucGZYNWNsRVRtZVBhWlFUR2dPSExqanowN2VYY3pGNG9oUy0zWURXM0tCdllVYnFrcGdDR1VmNA?oc=5",
+  "nguon": "Laodong.vn",
+  "ngay": "2026-12-28T16:45:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Công nghệ thông tin",
+  "tieude": "Cổ phiếu công nghệ đồng loạt lao dốc: CMG và ONE \"nằm sàn\"",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdFpTZFV4WnVMWm9HNE4zaW14SEFzYzNnV3RqREJzRHAyNmdqdmJ5MDh3Zkp2OVRiNS1tZHZ5UGpQV2l1MWVBVC1BY1ZRbnh2OXJUdGhIVG1JRDZuUlAtdFdlckZHc1p3MjdZZWZMV2FzeEdSdzk4T09hQWpJX3RFUHR3ajRxWW4ydll1d0dpbmhjUQ?oc=5",
+  "nguon": "Báo Dân Việt",
+  "ngay": "2026-12-28T16:42:12+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Chứng khoán",
+  "tieude": "VN-Index mất hơn trăm điểm, 'game' IPO giúp một cổ phiếu chứng khoán ngược dòng",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORDZzTjFmSkFrWGlScFJfOGk1dnZEcjcwZk5vckRFNGFtdGpwY0JTYndWOUhSV1hEY3VrWEJJUHF4WWxHNDJRcEFvMFRNRWxmQkdvQXJXZTZURm9xLUhHWjJlZ3YwOEZJN05rN0h3ZkFhNnNfYXBxcTMxbHJBVFFaS3ljeTJhRUNtM05mbmZQbG9jVFdheExqUWZ3aWlnVUZjSmkxMURtUVVDYk03QU5BaUNn?oc=5",
+  "nguon": "Người Quan Sát",
+  "ngay": "2026-12-28T16:22:01+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "BĐS nhà ở",
+  "tieude": "Lực bán tăng mạnh, nhiều cổ phiếu bất động sản giảm sàn trong phiên hợp nhất sàn HOSE",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNi1oSENHbmxNMWxIX3NtNENpdmhBX05NcWlBREJIM3JtMGtWY0ZWNW5JVU83ZHZGWjFzVTFKYldWaS1pMU1TVjZhUV92OVI5YVZMN2Z3aHRNVW90dG9JN1JzLUxSWG1RZERIRG1zanYzNmN4djNjUUN6N2VaQUVBTW84WkZVLXdid3htTXBVMm4xTUloa0VzYVlQaFA3Q2FaYzVpU3lKeUhwVXpnWmlQWVloZGViVkV4X05ickZ4T2pqRVVnTjl0WUhqWdIBywFBVV95cUxNNi1oSENHbmxNMWxIX3NtNENpdmhBX05NcWlBREJIM3JtMGtWY0ZWNW5JVU83ZHZGWjFzVTFKYldWaS1pMU1TVjZhUV92OVI5YVZMN2Z3aHRNVW90dG9JN1JzLUxSWG1RZERIRG1zanYzNmN4djNjUUN6N2VaQUVBTW84WkZVLXdid3htTXBVMm4xTUloa0VzYVlQaFA3Q2FaYzVpU3lKeUhwVXpnWmlQWVloZGViVkV4X05ickZ4T2pqRVVnTjl0WUhqWQ?oc=5",
+  "nguon": "Tin nhanh chứng khoán",
+  "ngay": "2026-12-28T16:04:48+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "BĐS nhà ở",
+  "tieude": "VN-Index mất hơn 16 điểm, 84 cổ phiếu giảm sàn",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMk1VcnBGRTd0b2YyTGxiNURMcVYtb0ZLQ2w5SGJYdlZqSnNPSktsQ3ptZm5DQ1M2eHBuMmhkMkYwOG1IZXhNYlhDUktOSjdCeEVhZ3dFODk3QS1Cb1FwcjFiNDNHZG9BNTlqOUl3cU4wcW43UnF4RDVmVHRlLXY3eVpFOFBuQQ?oc=5",
+  "nguon": "Mekong ASEAN",
+  "ngay": "2026-12-28T15:55:34+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "BĐS nhà ở",
+  "tieude": "Hơn 80 cổ phiếu giảm sàn, VN-Index thủng đáy hơn một năm",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYTBSNlp3eDRMeVlmdlBDZnN5QW04NjlTX3lkSTlFUFplRDhUNFNobUNOSWoySkZVRjJnSVBsQjNCV2d5elNqSWo5YlhIUEdtTkl1TjZJWDVHZk1XQ0RidzhYY19QSE9xYUo0Rk9fdm14QV9CRXNTcFVtN2ZCelNyb2xScm1PLTEwY0NQZHIzbFIzbjQ?oc=5",
+  "nguon": "Znews",
+  "ngay": "2026-12-28T15:55:06+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "BĐS nhà ở",
+  "tieude": "Nhịp đập Thị trường 28/12: Cổ phiếu bất động sản giảm sàn hàng loạt, VN-Index tiếp tục lao dốc",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOVo1SUNQUkZBY0JPdVcxRGF3SzVNTjV3QzVsak83dElqeXVuMjhVU0g0aDZjSmxGbDhjaW1OaDJvYlZpMTZZSFN5QzZUbDBwOTY2YWwteWlKb0hlSXRRenZlWmNMRVA0MmVxYy03TUlhbmdtaWU3TGlfUk92TGpMcUMwcUVZTzdSaDJYWDdlRGJpOGJhdl9CSHRhejAzZmtiVi1TMVpBVFB1MGZaMWFlT0tqVFhGSnY5cE0zQ0Utd19SbzZRYmZyV19PSEY?oc=5",
+  "nguon": "Fili.vn",
+  "ngay": "2026-12-28T15:45:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Hóa chất & Phân bón",
+  "tieude": "Vinachem chính thức đổi tên thành Tập đoàn Hóa chất Quốc gia Việt Nam",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWE5mYm9CRXJpSG1jVWxpSFpBbEp5SHJMUlZfbHJiQ2pxY2RBd1VBU2F1UkZnaVNXVERRUW1FNWd3bDkzZlVpR05teHdEc3dVM1JTWXctcVM1eDM1THA2U05hMFVhLWlzUVVjNjJlbFFrMEdCV0xuWE5BQ0k5cUlmMzJ5ekZSUDM5a1pDVE5YM2xpREo2c3FvMHBNd1ByUmc?oc=5",
+  "nguon": "Bnews.vn",
+  "ngay": "2026-12-28T15:32:16+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Dầu khí (thượng nguồn)",
+  "tieude": "Doanh thu PV Drilling tăng 22%",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02SmdGNXNUb2E0RXQtZTdSeVRiRHdnckNMMUEyTVZ4bXBoZ2ZTdkIyT2pCMjlfNmEyV2N1UWhtNEk4aUJZTi00U0gtTFVaajRSVGQ4OFpLYmJUSmRTUGphVzMxVE5WQzA?oc=5",
+  "nguon": "MoneyF",
+  "ngay": "2026-12-28T15:22:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Dược phẩm",
+  "tieude": "Chính sách mới sắp có hiệu lực, cuộc đua giành thị phần ngành dược sẽ thay đổi ra sao?",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ0xNc2Y1ZndTSUFPc0VXeUVBMVNQSmNiUkV4ZF9ieG45YkUzNzBZbTA5RUsyOEx1UVJ3OGF0ZXhoekpwNEV1VFJuVTBneG10ZEtnUElST1FOaVRSZmNFMElwU2R6NzJyQXA1ZExqRnlXZk1DTENhYXFPVFZ1UlpiQ3MyZFQwSkFoN2djVHB3NlBSUFJFWG9Jak9pODk0bEcwdWRTN3hZNmkta1QtMVg0UlV3?oc=5",
+  "nguon": "Tạp chí Kinh tế chứng khoán Việt Nam",
+  "ngay": "2026-12-28T15:21:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Thép & VLXD",
+  "tieude": "Ngành vật liệu xây dựng năm 2026 ước tăng trưởng 14%",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWkp2M0hWYjBZZjlPSU1WMlBoZlo4TENXb0l5ZXdOS2NxSDVHcHZKUms3T3hhTGdKRGxPQ21LX1UzRUtlSEtKMkdxV3UtNlR4enV1Vi1tM1k5VmVDd3JSUWVIX2dQNkZqMlJzZXJJYV9ybGhfdDZRem5jcWVjQnJtc09XZGIyVDhtUWdMNU43QXlyUFZBV1E4SmMxNDE?oc=5",
+  "nguon": "Vietstock",
+  "ngay": "2026-12-28T15:20:33+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Cao su",
+  "tieude": "Giá cao su tăng, Indonesia vẫn lo vườn cây già cỗi và nhà máy đóng cửa",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTRvdUc2ZmMyVlNXa1kySG1KY0EzLUdHdGt4RmthNXh4bkVjRFpQazlEdmhXX1ZNbm9oRDBZUEhwM3RWRU1wUzdoWVJ5elYySHA1a1hVTHB3ak1jRm96Zzh6VDR2WlNCNnJ5X1pJNTZQWGl5Z05nNWJVUmVXTnRWUzhKUzdTZnZ3ZFduai0tdElpTXYxX0VCUWw0OTdYSF9EVVF3ODl4OVJyOHdL?oc=5",
+  "nguon": "Tập Đoàn Công Nghiệp Cao Su Việt Nam",
+  "ngay": "2026-12-28T15:16:40+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Cảng biển - Logistics",
+  "tieude": "Hướng dẫn Xem kết quả học tập sinh viên",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeWZHV2IyNGFJckJFZE1ad0R1ZnBZV0VxTW8zUFZHQjllbWh5bW1WZlFzTzhCUjJsdFBxV01yUnhxSDdZWVlycFJhVU9sNzhVMk5Ba1BabWtvLXBUdUYyUTRVX2lGUERkeUJ1VzFyVF9EMG1rMnlZMVNfb29Iblo5TGJB?oc=5",
+  "nguon": "HIU",
+  "ngay": "2026-12-28T14:45:36+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Hóa chất & Phân bón",
+  "tieude": "Việt Nam vừa đón tin vui từ cả Trung Quốc và Nhật Bản",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYVIwTThSNUpqaWVkbWs5MU9UcVo1WExFcUFORlhnLWh0ODZ2bkZJTjFFOE0wdW4yMGRqV002TlAxb1BfV0ZIWERKdW55WjJLZ0JLVlBqdVV0cjZZOFlpTXZacXBvMUt5eDEwSHN1N3ZBdFF5SGlyanlQSWxfZ2JhSFZVbHk1MXlPc1FjX1otOG41VGJNOC1sTw?oc=5",
+  "nguon": "CafeF",
+  "ngay": "2026-12-28T14:14:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Hóa chất & Phân bón",
+  "tieude": "Ngành phân bón đứng trước các thay đổi lớn của thị trường trong năm 2027",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZlh2cVR3WFN3QVBaTTNOU0NYV2lSaVFUcXc2Sk01dUxYcEhTVFNNaFNsZ0dZWl84dXJIRGpsRjFMOWtZY3BmZnFwX09iWlNGOGVSR2E4WkVTaEUwTHBkRFNsdHFNZkFqaDdyZ3RiWU1wbjQ1NVR6UjBDRWloN3RfeXViVnF0Y0ZUV3RjaUk1WDdGY2FiTVJYYTlvaFY2ZzlYeEE2a3BwX1BKQWdWWVR6YVZVNUxVQQ?oc=5",
+  "nguon": "Vietnam+ (VietnamPlus)",
+  "ngay": "2026-12-28T13:59:33+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Dược phẩm",
+  "tieude": "Ngành dược năm 2027: Hàng loạt thay đổi, thuốc nội đứng trước cơ hội bứt phá",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd2JiMkd1bkoxc2R0ckM2MHJJOHZnc1NJNThDaEFTRGtSaVRRdkRzLURPN255SVhtZ3Etb1ptQTk2dEhBY29oMzRzZWtTSmJSdXkyWktYUGxNelZYb1M3MUNtRUNHLWJLTUtvX1dMMUo3YXFZYVc0SzQ0SnJpRDFPOGREX2hkQ0Y1cVdHX0dOejh4NEpjWEQybHMxX01qOVBSSU9xYVdRTjNqcTY4a3h6Qg?oc=5",
+  "nguon": "VIETTIMES",
+  "ngay": "2026-12-28T13:24:29+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Dầu khí (thượng nguồn)",
+  "tieude": "PV Drilling ước doanh thu vượt kế hoạch, lãi sau thuế giảm 24%",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZm0xa1VmcXF4aTkzR3J6X3V2MGZCaFlGZEoyekZRVk1VRWhqb0RRcVFfckdTR0Q5UWxfd2JOZjRUOXplN3VBcHlnR2lqODBkLUpUd296Qnl5bUwyMzRKbW1RRHhucHEwQkFGcUN3aUx1UGlSdFJ6bTlsYTFnYmVjdWVRZGNVUGpiOHpmNW9yaUppaEx4ZFg1LW5TYlp1RmVtTmc?oc=5",
+  "nguon": "Fili.vn",
+  "ngay": "2026-12-28T13:11:51+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Ngân hàng",
+  "tieude": "Ngành Ngân hàng Khu vực 11 ưu tiên dòng vốn cho sản xuất, lĩnh vực thế mạnh của địa phương",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaHd2LTVXTGtyczNkT2NvRGxQUU1wQjJucmNvNHYyTHBBZnFEZG9UUVRWUXhJaFRJQkEwcUtIcTJZelE2TXc4N0tVYUxYZExJNWpxaGowblQ4eG1Wa1IyZkJvekVud2pMeEg5Y3N3WkFhbVVyTXFTd3VFV0RRMXdPLWZ5MFExcFV2N3VvXzN6X09DZmhJS1NWLWt0MkxJd2hyWTFILTYwcmNOandoN2pteUI0VUFvb21lSFlvQ1Ztb1EyOW5MZURV?oc=5",
+  "nguon": "Thời Báo Ngân Hàng",
+  "ngay": "2026-12-28T12:39:11+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Chứng khoán",
+  "tieude": "Nhóm Vingroup kéo VN-Index thoát hiểm, hàng loạt cổ phiếu chứng khoán, bất động sản bị bán mạnh",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX20zcHhfalZJN09sNkhMYWpJVFhaWGJLYXBHQlVneTdUcE5nQ21talZlLXZyOWY1ZmoyTE90all2V1VXckdqX2lGbktVNVY4YllPRFJwbEkzYmhzc3FvQlJlTTVxVndhM2JuYS1MU002ZVJVelZycGw4MWxMRURTaWI4VG1SR0lG?oc=5",
+  "nguon": "TradingView",
+  "ngay": "2026-12-28T12:08:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Chứng khoán",
+  "tieude": "Top 10 chuyển biến pháp lý nổi bật của ngành Chứng khoán năm 2026",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMExDYU5iWUd6TkR2YXM2djl0aG82cHNzcnpPaDQxMF9Ual9nckpKTFBuZGZicHVBcEd6OVFjN3hnaGEyTnpKOFFKVHpvM0RVZ3JzWHA4UzhDNmVBQkZyLU9aOF83YVpYb1JpYzJSMXNQei0xOVhXTFZGd21xZVNUcEhHZHRhVzRzd0tFWHEyWXlSazVHa1FGV3dsd3JLdEtfek92MU9wVQ?oc=5",
+  "nguon": "VietnamFinance",
+  "ngay": "2026-12-28T12:00:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Hóa chất & Phân bón",
+  "tieude": "Xuất khẩu phân bón tăng gần 70%, lần đầu vượt 1,4 tỷ USD",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaWE0U0xfRExjX0M1SjBDTHlleW9IckJKeHljejdKZWN2MmtyRVRlMWh2Unk2N202akRFV2xIOGNiTDBWOHcyY0dhOElYdHhBc25Xa3JEOGZPcDgyMFFhbGY5bEdkajgxZlplWDRlbEltMDRfSDBKNmJKaEhHbTEwNENZUDc1eDV3X0JoN1VjRQ?oc=5",
+  "nguon": "Baodautu.vn",
+  "ngay": "2026-12-28T11:53:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
+  "tieude": "Bức tranh bán lẻ cuối năm: Người tăng tốc lợi nhuận, kẻ đối mặt khoản lỗ nghìn tỷ",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc01HZ2c1MkZzNktRdDQ5eFpET0kxd3BtUWJSVXpmb3J2TnhhMTdhcXZVWWs2VGVWOTgtc01kb2ZhQjFXbEJOcGUzX0ZwMlh3UlRUSGhHQnNDMnFHUWZoaEZrNkdZOTNjYUVLaDN1NzJrZDJQdUpseTFlLXhnX1BHbVViRVRxUVk3OE1pbTI2bFVjZGpZUjFoRzROMzBGZVpHRlMzZEZzS3J4UWo5RGpHT2VpVS1WXzhzMWc?oc=5",
+  "nguon": "Báo Điện tử An ninh Thủ đô",
+  "ngay": "2026-12-28T11:51:54+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "BĐS Khu công nghiệp",
+  "tieude": "Những doanh nghiệp đầu tiên lên kế hoạch kinh doanh năm 2027",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMkotQ0NlZC1NR2hTT05wYTBna3VyWEEyVlo3WHBDbm9mNXBJNEp2b3JacE4yUXBteGprZV9LNi1XSjczaEFIdTQ1Yy1HVWdsbHcxSVdLMDZfOXNXSjhfYVZTOTdtNTg4dDJHTE52b3o2YjI1bF94SU5SM2RwbVpQRF90M3ZUTTl3UC1way1RTGtYN0RqdTJXcV9R?oc=5",
+  "nguon": "Mekong ASEAN",
+  "ngay": "2026-12-28T11:48:59+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Ngân hàng",
+  "tieude": "Nhiều cổ phiếu ngân hàng giao dịch dưới giá trị sổ sách: Một nhà băng tư nhân lớn có P/B thấp nhất ngành, VPBank cũng dưới 1",
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNendFYUpTWUJ1SGJEVTdBZERZUzNLaDZVS0k0TFdjTUE3TjY2dURSZ0RKaUxobl9FcWZlTGU2MTJBbjI4cnRnRzltWUswYmpfd0tHZVROOFBrcVBvVnEwMTZ0ckNJTnFXUFdMRWY2ZHVhaFhTQk40RnM3TUpuTGl6bEdVMlZST3ByeVFPRVgxbUhCQWtCbmo3dHJrVHd5eTNLeFhMNWlub2tjamRqaU1jeXlrYmlrWWdZTmpMS0RXSTlhbjJWeWJPeGs0a0s4ZTBHY0hhOG9PbktaSUgybWI3QlFPT0ZDQzNQcVVDRW9la21sMmc2?oc=5",
+  "nguon": "CafeF",
+  "ngay": "2026-12-28T11:47:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
+  "tieude": "Ngành bán lẻ của Australia lao đao",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTVFiM2dzUWxZbjFKdFliQ1JNMVkyTUtTYnl0R0RNWWw3R0l3S3R1QjBDSVlIUzJ1dnV1VXp6T1FVbmNpYkVITmVkbmFtWHpseUdJSEVTZUZDMW9ndTkzNldQMGFkV3AzMjdQb28tOVNpaDM5Ny1oaV9OTEFHUUNkN2JOWVhTNUNtSFE?oc=5",
+  "nguon": "Trung tâm Nội dung số và Truyền thông",
+  "ngay": "2026-12-28T11:18:50+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Dầu khí (thượng nguồn)",
+  "tieude": "PV GAS shines at PVD RUN 2026, winning first place overall in the 25km race.",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX25SMVh4T0JVVVZxUXNBYlNJVlBPakFHRVo0RnpmSUhlTTVzTnE1aDRzbHY4N2NMRWZHYzU1U1pNUW0zQkt3bFdXVkJwT0hsN3I4aU5yRjVoZTVycWJhTXlWMWZOSmtjYzlwQzdJcmwwb00tWUgyU3B2cno4XzhMeTlvYlk5aW4xWUlONHpBUVpVbnVxZmk5QQ?oc=5",
+  "nguon": "Vietnam.vn",
+  "ngay": "2026-12-28T11:14:02+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Điện lực",
+  "tieude": "Ngành điện năm 2027 đón cơ hội từ nhu cầu tăng cao",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeXVVTmN4Wm1lcHhBdURtNkJPc0twZHBRODB0SThkbjlUdXZ6TFBCY040cTQ1S2E3QnBSYmR5NzJTMDBNeFg0Zmh4X0ctTTRicXFVYWpTODNXVXp4MUFJcVBHcnYwTmpET2J1MEJnbzdjVU92aGl0ZkRjZ3BXb3pGa19xVXl4bEk2SzV6azhIb1JrTVY1RElGcUdmOA?oc=5",
+  "nguon": "Tạp chí Thương trường",
+  "ngay": "2026-12-28T11:12:19+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Dầu khí (thượng nguồn)",
+  "tieude": "Báo cáo nhanh BSR, PVD, BSR lãi trước thuế kỷ lục 28,5 nghìn tỷ đồng năm 2026, kế hoạch 2027 thận trọng; PVD lãi giảm 24% vì chi phí tăng",
+  "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNYTdaMkl6ZFpGTV9qQm1ET1J5OUF6MTVrT3R6Q2Qtcnk3TzU4dm5RVWNPOFotQ1ZvcEQzVUlQdE4tRmk3VTA3aldvTnJpeHNmalZLS3hZTVU2VWp6dWVDemFQcGRaSy1TTm8zOUlzVnZIUVZvRm5NNzhldXJ1NXRqTFlQWFQzcFNVQkI3dWEwVzNWNDhuY2FseUJfTEVxem5MQS0zSjVuX21nQWNmQ182Q29wdFFDR2N5dWI1aVpjb1BaRUdmejNKNWluVmQwQ1B0SVpVSy1WSWZuLXR5bnZwQ0FJV2M1QlBMbXBsQkZVa01IRk5TVWdFY2N1b1M5bFZIRkJv?oc=5",
+  "nguon": "24HMoney",
+  "ngay": "2026-12-28T11:08:29+07:00",
+  "baocao": true
+ },
+ {
+  "nganh": "Hóa chất & Phân bón",
+  "tieude": "Vinachem phát triển 5 nhóm sản phẩm mũi nhọn theo Nghị quyết 57-NQ/TW",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFRRSW43TXdIMXcwTWtQcGJLeFE4NkRuU2YyNzhvcTk2R0dLUzFic3VYcktBbVVQSTl5VTN2c3R3VXJIMjg0cmg1QjB2STVPUjM2cVhTRGpaUnRaLU96empISUJMQ1FGTFp3YXd0Zkc5X1ZBQkgwbVF0elJIcWhBLTZUbTl4UU1GZHoyRjEzeGhOT1loSkRR?oc=5",
+  "nguon": "Vietnam.vn",
+  "ngay": "2026-12-28T11:08:06+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Dược phẩm",
+  "tieude": "Đẩy mạnh chuyển đổi số trong quản lý thuốc và mỹ phẩm",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ2xHVTNWUVZ5ay1CU3lnQVhwZWlDZ0NyeG9HYkczbnl6Mld5THRBSWRWQjJwaFd1QW85a202RmZkLWFzQko5NWRUVS1FM01kaWlTT3AtRlN2c0I3MVF5dV9PV05JbGthbUROUkY0eFJubGVFUURYMVBCVWJSQjQ3ZUhnWWZlWVlEelVrN1Zlc2l6Z3ZrZlBBZA?oc=5",
+  "nguon": "Laodong.vn",
+  "ngay": "2026-12-28T10:28:14+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
+  "tieude": "Australia: Chuỗi bách hóa 188 năm tuổi lao đao, hàng chục nghìn người mất việc",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeWNGWXFnb2hhOC12VWR0bkpaZVYyQm1VTXFadjkzZFROZ05wdXAyajhfX3g2RkNzeWJja25zcE00ZnFuaFBCd0lZQk9uNVd0S1paU2k3NUVYclJSWkRBSG9NNTFPVDBzSldfVEtxV1ZwY0hIaXNXQkNLSkhPb3hBV25ZaFhjUVhPdS05Y0RiZ3JoSnJ1V2NxYW9WbTBERVRRLTF5c3Jfa1A?oc=5",
+  "nguon": "Bnews.vn",
+  "ngay": "2026-12-28T10:26:33+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "BĐS Khu công nghiệp",
+  "tieude": "IDICO (IDC) sắp bước vào giai đoạn “hái quả” từ hai khu công nghiệp mới",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTW5kSlMwVU1TX3R3SnM4QzBxSHMwaGRNQU55YUF0NWx6aEtRWHFFQkFoV3Y2Z05rZDZJSk02X25DMnJSRW54SHN0dFdxRE5zOEc5dXV1a0dBOHVtZ0tHS1lQR2NsNUpDV0pOOG9VNUpWZktfWGxpUmlHLUdXaV91MTZzcUFyMG92QVBxaFAzekI4TmdOdjB0LWpkQQ?oc=5",
+  "nguon": "Tạp chí Kinh tế chứng khoán Việt Nam",
+  "ngay": "2026-12-28T10:10:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Dầu khí (thượng nguồn)",
+  "tieude": "PV GAS tỏa sáng tại PVD RUN 2026 với ngôi Nhất toàn đoàn cự ly 25km",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNemY2bExNMFkxX1lCS05MeHNzQzBOX25TTmlTU0FnN0FQYjZ3ZmNHd1hMV0piTDNyaHQzX2lBaVQtVjFsZXhIZ1hBam9ocHNZcGcxMV9vc1dfQ0E3TnVJOGlpRDNYWlRmcnpqa051R1RYellra3Y1MXl6QW85UVdNYjgxYUt4enEtWnUtY0QxeWVEVXV1TkNjWVk0MGJkYnZoRGZERFNXeHEyVWw3aGhWaA?oc=5",
+  "nguon": "Báo Quân đội nhân dân",
+  "ngay": "2026-12-28T09:38:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Hóa chất & Phân bón",
+  "tieude": "Chỉ cần chụp ảnh cây trồng, nông dân có thể nhờ AI của Phân bón Cà Mau nhận diện sâu bệnh",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNXl5T09nbzUtOEtaQXpLUDJNLVlfdmhpaWxvd3hsMWVPVGhDRkFUNHlvUV92VTFodTBxNGt3V0Y2OEpGUWZCdFZ6dVZpYmNDSjlDX2hzYXB0VFN5SkNpcHVCQW9PSjZRbU1GcjAtaGxEYi0yN0tROEtaZjJNbkVRQVp2Z1RnNGF0dVlqYUxiV1JQajNSd0pDVUlkc1NKWDE5eWZVZHNtWFV4T1NJSmZHUnBKSDBWRVBya2lnRXUzR3JMYXJ2VWc?oc=5",
+  "nguon": "CafeF",
+  "ngay": "2026-12-28T09:37:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Ngân hàng",
+  "tieude": "Một cổ phiếu ngân hàng tăng 32% tuần qua",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYnRwMi01RHdQeXl4NkpSUlRmMElSMTU1Tlg2RG8tQnVGVTFURHpnVUNyLUphZTdIODZ1dkx3ZFU4WmpNaG1iTWhxQ1lMS2Nfd3J2MHlnYndHVU1weEo3ekpzajYwYkVscHRnRDl0dVB6dERLaFFRWnpsdWFWS215X25ndVp4dw?oc=5",
+  "nguon": "CafeF",
+  "ngay": "2026-12-28T08:56:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Dược phẩm",
+  "tieude": "Bán vàng cưới, vợ chồng trẻ đầu tư 2 tỷ đồng làm hồng treo gió",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2gtQUhxZk9MTFN6S2RzMHVjUk50WEU5WnNBVVhlaWE3aHZvejA0OWNkZ3BwZmJYWGhzNExTaklPbGxmWnJqSkNkeTE5bmJCODFyN0NtWktOVE8xbEFVZ0RKQjVxRjlIUHZsYWx0M0ZBOExZQU96Vkp0RkxFaVpicnMzUm0wLXMwcWNpSHU0WXQ2TWs3bmYzNGtEdXVvNlo3TjhZ?oc=5",
+  "nguon": "CafeF",
+  "ngay": "2026-12-28T08:27:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
+  "tieude": "Doanh nghiệp bán lẻ tăng tốc vào mùa mua sắm quý IV/2026",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOGlHYW5ZaTFCaXFCSE0yd21jbVZpZzhfTXU0QjN4bGl2N2tMVW1VLXRpcjJXTC1lVFFSSGhlcUxCSnVBYlJvRF9MZHhMNE1oSFRlRmFBQ19XUjR0Nm5iY0pBOWFzUS1SV0FYX1dPMWVVakRRUU5PcWtyLXBteHhQbGRRVHpNOUVvRUFvVF9PaHBqRVU4NGc?oc=5",
+  "nguon": "Kinhdoanhnet",
+  "ngay": "2026-12-28T08:25:08+07:00",
+  "baocao": false
+ },
+ {
   "nganh": "BĐS nhà ở",
   "tieude": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPX1FQSWd2Uy1zOHlKQmdzZ2hkOExvWW1UbWpVQkxXZ1RRZ2lpbUI3VGNzWnZUUjVFdDFZcjJ4WFhCWThMd25ITHU4c201dTF0QmFNV1VlaENZbmtaLVQyaE5pclc1VkZoOXpBMk1CQjZvTXoySXhIMFdzeUJya0JwUDZ6TXBkcmhETlR1NnB5eU9ZWE1URktXajc4LXB3blJIVmZNWlpHNXlwenExbTh3blYyY01JVlFTVW16dXZUNzNTeHpMdFdtRlR4cjQzaDM3emVTMXl5cHZ6ekVHcG1IMGF3em1MTC02dmRBRzV3?oc=5",
@@ -21,6 +341,14 @@
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbkRlUkl5WjFYZjUzT2JoR1pRWUNnWFp3X1VUWGQ2NDZDWGd4WU1TQktRekVJQ2RlVDN5dnByX3dWVm1FcnkwNW5DMDRMU2QxNUdWdkxKeW0yNUtMUng0SDJrTGRLb09hckJSZ3dLTGNVR3NoNGRKR25MVTJDT1haZVdRZzg4VnNaR1hFaDhSOFZuT1M3WWtLOEdRaG0wNkxwUFpCbUxRR3BvODRBeFItbmxZdVd0R0xaRjIxcC1tNTlWN1Uzbi1rRkJB?oc=5",
   "nguon": "Thuonghieucongluan.com.vn",
   "ngay": "2026-12-28T06:07:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Dược phẩm",
+  "tieude": "Tháo gỡ khó khăn, thúc đẩy ngành dược trong nước phát triển",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQUFBZnFCd3hOa3FvNUJtOWRpUnU4SXRDWlVick04TkxqVmdibFdSTnp2THVMX0NkS1JkNzFvanhRN2ZKQVJ4Y2VPOVg1d245ZkRYa2U0aV80NnlPZlh5S3pwWDRGVDhFcENJZDhleS1WbVd3SzVucTBSUnlKVVJseVBvZEZ1YTMxT3BCNEY0dE11cS1i?oc=5",
+  "nguon": "Báo Công an nhân dân",
+  "ngay": "2026-12-27T22:11:27+07:00",
   "baocao": false
  },
  {
@@ -181,6 +509,14 @@
   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeVJPYmRuTlplQ21TSG5QaDY1TjRHUnpUalhVMTdyamRIdVRZdnZ3aWFzb1BiTm84MzJQa3dZemgtTE1EVGpGaVRDSXFIdnlmaFdjMzlnZjBOcUhVVDFTenRUTGdTQzVxX1JaRUtRS0tSX1F5a3hVaTNrMmJqNXVmenVOQzJwUnFXazU0NV81eDNjODh2X01RNnRjT3Q2dVNzZDUzWVEtYzNKZkV2d010VWN3NlFld0Vqalk1OUVydjBTVl9ZbzBtX19rcE5sNzc0OVM2VXNZSFhMWWVEQnloVWxWeWNSZVpvM3c?oc=5",
   "nguon": "VOH",
   "ngay": "2026-12-26T15:01:03+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Điện lực",
+  "tieude": "Văn hóa an toàn - nhìn từ trách nhiệm của ngành Điện",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ3pMN0Z1cGJicllWQW4wV00wY1hfYVBfZllIYlU5WVp2RFg0ekc0enNYNnprQUhKajg2cWlhVTJSMXdsTXpCTWRLWVgxMGVGNjJpSEVQWFpwLUdMeXRmN09Ha09KUzhHUUN3ZkQydU1FYmF5a3pKOHBLT0RxQ1FiVlBXUEpYb0ZkT2s0ZVFGaw?oc=5",
+  "nguon": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+  "ngay": "2026-12-26T15:00:00+07:00",
   "baocao": false
  },
  {
@@ -505,6 +841,22 @@
  },
  {
   "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
+  "tieude": "Ngành Tiêu dùng thiết yếu",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sbWh6eGdoSmhCaXJUQUlDTWVnYmJqRTVqTHFPODRzOS1RMGdwdGJocnMzM1k3Vmo2bFR2eFNUYlJzSldDYlI0a1pyTl9UeVBoUjJFWnY1M1BLdGdPYjY4NFhlQVFFblhMYVF1U3Jn?oc=5",
+  "nguon": "VietstockFinance",
+  "ngay": "2026-12-25T16:35:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Dược phẩm",
+  "tieude": "Ngành Dược phẩm",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uMjRkTml0ZmZVXzcyNHN0RHJwZWlQeE9xSmNuU2NrVEhtZU1xVDRicy0wMllIZ19KUWdVdElmZEQ1c0lJbGlVNGdBU0lyOFY4QW5QajgxMlNBTDVrRkJIUzNRQkF0dw?oc=5",
+  "nguon": "VietstockFinance",
+  "ngay": "2026-12-25T16:35:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
   "tieude": "LOTTE MART Việt Nam được vinh danh Top 10 Doanh nghiệp tạo giá trị hàng đầu Việt Nam 2026 ngành Bán lẻ",
   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcXYtcjdtWkZfLTBvYS03QjRTc0RmcXBPOVlUN2FQelJOV1JZcUNRMnlody1SOWtlcDVQa0FpY0JVaTlGcGQzbUVteU84anhiWkM0YVlITmo5T29SWHg5SHd0NU1Sa3dWc01yVHBDczRiTEpwc1RiaDk2TFZ2N21BWWhIeDQ3MFpfWU1wdGNocTVKX2syVWtjMGt1XzRBQ29UT0hTLUxxbzBQTy1relNVeDJETmhtUXVjbVdDNVRGMXY5clZoNlNpb290Nkl1OE5y?oc=5",
   "nguon": "Baodautu.vn",
@@ -728,14 +1080,6 @@
   "baocao": false
  },
  {
-  "nganh": "Dược phẩm",
-  "tieude": "Ngành dược Việt Nam: Thuốc nội đạt doanh thu 3,8 tỷ USD, xuất khẩu thu 320 triệu USD",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTW5yd2R0Szc4cmJwTzI0a2FHN0hUTUN3VDByRlBNalhYa3BkMUtCSFpSRmZHMWJfa2lfVGx4c3FpWXJ5UC10MElvanY3cmZWWFJaZ3gzV1BhS1lhc05lNTlGanIyMURSV0l0eHNabmVjeXQ2bzBCQjN4dklNWmp6cy1OamQyWmc2UU5HQm5WRU90Q2lyY3JUUlZIOEdRMGlXWURrUUlZS3k3RmxUSHgwWkV3?oc=5",
-  "nguon": "Việt Báo",
-  "ngay": "2026-12-25T09:09:28+07:00",
-  "baocao": false
- },
- {
   "nganh": "BĐS Khu công nghiệp",
   "tieude": "Dự báo lợi nhuận ngành khu công nghiệp quý 4/2026",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeS1jbHlvaXIwYk5jcEYxZUZjcldrSjFOTE54aDc4Y2t0RG9fLUk0T1Jta3pkUERsdkxSTmNrLXRId2IzZmVYaWViU2k4YkF4UGpkMzJzYmhmX0dRZXRhUlFXQ1Rha2l6bVhIZS1GTFlNcGZ4RGFhYmd1SWRPOFUyaDM1Ui1JYWNWaUE?oc=5",
@@ -757,6 +1101,14 @@
   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQZXd5Z1k0TFVKX0JyNWkwOTM5QXd4SU5kWEQ5TllLOXIxU2VxMVl4TFNCRkN5TE1HZmItQkRaMlBxakstM3ZLSVFXZ1gwSWR4a2lVR1BaVnVWbHprTF84VTlfbWJTR1lHZ1dZb05WU2dvam96NGxZRUtDTGlhOVJTSUE4UzRxVUxNQlU0amxRMGVOVlh2bHB4UVFXeTJYaU9fZmpIU29Zb1kxaWFvWS1ac0J0VFdCYzQtVW9BSDVlU1d1MzFIZC1nNndZRGtMV01WOFUzV0lUV0lpQ3ltZmMtNzFmVG45RlRwOU5TbmItbDhrRVlnbVM2R1VJTkZ4V2Fvb3dMMldsVzIyRldlVHN4TlZsdzNkU25MU3JvZWV0MmZOQ0xTcUE?oc=5",
   "nguon": "GenK.vn",
   "ngay": "2026-12-25T08:58:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Dược phẩm",
+  "tieude": "Ngành dược Việt Nam: Thuốc nội đạt doanh thu 3,8 tỷ USD, xuất khẩu thu 320 triệu USD",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUy1XS21TaVJVRkhqc3hqOWlzSktSM0t5cGoycnFPbE95N3F6a2JaRVgwTEV2enQySDBvSTd1dTlES1lEZmtXV3JZRDI4VkZIck9WLTBtY3AzeXozTW1POFNCQnBzS3JqLWxRV21TbW1rb0lCWTZpaFZNaUhEemZQaGVhYXRQVzlfTnRiMEJqRTlhcTZOZ2txd2xMSHFuMy1jYmNSTVBYeTR1eUFLdVZMdC1BelVPdWxuekE?oc=5",
+  "nguon": "VIETTIMES",
+  "ngay": "2026-12-25T08:31:19+07:00",
   "baocao": false
  },
  {
@@ -1130,7 +1482,7 @@
  {
   "nganh": "BĐS Khu công nghiệp",
   "tieude": "Viglacera sắp mở bán hơn 2.600 căn nhà ở xã hội tại Hà Nội, giá gần 30 triệu đồng/m2",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6SU5tX0VvSUZRZ19hbnlMLThUNXNJUFZfYlVPUDBFc3hacDlGa25Ocko2ZldmYjR3QlhqOTRIYXdBdjM0UDNaaFJnaUdDSjZrR1hJaDFhdXhSemNxaTlzazRYQjVsS3J1NnZvdGh3?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uNlNIWFJCeUtERHhHU2FMMTEydHB6V3F3NWFJR2d5U05DaWhGcVMxM3BJMVFTYUhGZ05JY2Rfb3A4X2h1OHV4ZWNfNFpscS1pel95YTQyUEJ0Mjk3NnFXR3p3UU14ME9RbF9rYVAwbw?oc=5",
   "nguon": "TradingView",
   "ngay": "2026-12-24T15:05:01+07:00",
   "baocao": false
@@ -1640,6 +1992,14 @@
   "baocao": false
  },
  {
+  "nganh": "Thép & VLXD",
+  "tieude": "Từng rót 225 triệu USD vào Formosa Hà Tĩnh, ông lớn ngành thép Nhật Bản chính thức rút lui sau 11 năm",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaWlRRU9RYXd6ZExLdUkyeUpOX24yMlhWSFRBU05QWWVHTXVON3BHRWxwck1ZUHBNbmdkbTR1MmlmbWJrTlpCVFoyWFFwVVJEOGVacXotMGNIWFdHQm1CZERuMjFZMUhfc21EeDhqbmpjWXdGa2tkTXRfZEhVaUM2aGIyRzBCVy14ZkNLYnktTDc2bEpiN3dGRWJDMy1CZ1RJc0g3cElrYy16NV9nY1BsNkhuSU5SYkJsZGx0SHlDVlYtck5KbTFlTUFnR01IX3paZEI3dXpzWFRDZw?oc=5",
+  "nguon": "CafeBiz",
+  "ngay": "2026-12-23T10:04:00+07:00",
+  "baocao": false
+ },
+ {
   "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
   "tieude": "Lotte Mart Việt Nam khẳng định dấu ấn thương hiệu với danh hiệu top 10 thương hiệu xuất sắc Châu Á Thái Bình Dương 2026",
   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOUQ5YzFoVjhkTEhLMnE1NzMxN3JoSzVZMnpELW1vUlAydTM1YXZtcE1lSUpqWmRNUEpPS0NPa3RRdkhWTXFNbTZKTWF0ZFVhcVlVem0zYlZKaTZMM0lvMzBXMnhFUWo4TFBZdFdWMkQzeUhuWkRsLXVFTDVLQmVpb1JCaGVucFBEZWtqM3dnQ2RFVkk3cjZMVHJNYTJwY0xLV19rb2tpYkhUTnhJVXZqQlowdFNiMm1JdnlwTENFMEQxTGNJWEwtWm5iV1JydnRSMDZKN3JnaC03dw?oc=5",
@@ -1701,14 +2061,6 @@
   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE4xS0VGbVlsRjRZVllpVEpubk9rOC1qeHhsMzJ0czRhZlIwUmJtTFVoYThNWGFFSGpmUUFOcWJnLW0?oc=5",
   "nguon": "VTVgo",
   "ngay": "2026-12-23T07:00:00+07:00",
-  "baocao": false
- },
- {
-  "nganh": "Thép & VLXD",
-  "tieude": "Từng rót 225 triệu USD vào Formosa Hà Tĩnh, ông lớn ngành thép Nhật Bản chính thức rút lui sau 11 năm",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbWtYZG1FLUw2eWFCTDlPUl9RYWJWUlRLMkVzLWVWeGRVREZFZFJDc2VvWEktSm1BZ0Rwa09fa3J1WTJJbVNaelFuVGJTRF93MmpQdVZ2SjF0Vm42YmhET2VyQmNRWmJuVkoxLTJ2VWpuZnE2UmlaZ0xsV2RnRnFoemwzNFRSQU1Mc2sxSFlOWkRXMzFycVJXWGk2enl1TU1wLUIw?oc=5",
-  "nguon": "tin.skydoor.net",
-  "ngay": "2026-12-23T06:55:27+07:00",
   "baocao": false
  },
  {
@@ -2115,7 +2467,7 @@
   "nganh": "Cảng biển - Logistics",
   "tieude": "Những người trẻ ứng dụng AI giải quyết 'bài toán' tổn thương tủy sống",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNnRwSXFKNGFFR1I4UU1aaS1GbVRyR2NPU1VJNklVZGpDM3hEdDFVcUoxcmlOZnNBNGs4cno5dUJPQllZa3FSQnMtbTlIWkpxOEFtZEpNYktsN3pmb0ExMGR2dmU4LTFIQ053RV9CRzF5WjdlX3pYd01tR0w4THVwcERwd0QwRzVMQklYZ1dvdHNiNEhvU3VETmdZQjl1RnhqcEFlenBBZVJPOURXTW5DWQ?oc=5",
-  "nguon": "Thanh Niên",
+  "nguon": "Báo Thanh Niên",
   "ngay": "2026-12-22T12:24:00+07:00",
   "baocao": false
  },
@@ -2224,22 +2576,6 @@
   "baocao": true
  },
  {
-  "nganh": "Công nghệ thông tin",
-  "tieude": "S&P 500 tăng liền 4 phiên khi cổ phiếu công nghệ duy trì động lực",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xS0p6cTg1amZnNEVpVHZsZ05MWGJFSWdjZFFpbmdCV09uTnl0a2N6bXlad1lhTWs3dmtCdnRKMzRUdTgybkM4eUVUeHlHM0RfM09jMzdFd3U0M19nSGZGTlZ2eTdVb2hnSVdnVVlpcVVzUmFYR0NKbUx4NUVRalE?oc=5",
-  "nguon": "news.cvs.vn",
-  "ngay": "2026-12-22T07:44:59+07:00",
-  "baocao": false
- },
- {
-  "nganh": "Cảng biển - Logistics",
-  "tieude": "Tạo đột phá để ngành logistics trở thành động lực tăng trưởng",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFgtQjRDdmVOUzBfVFN0WjJpV2Q0NnUyWVZ5Z2YwTlZDVUltRDlVT3NSSjJGazlBN1ZSWHh2QUlSREJuRmVUSGMweGV3cHlNQlJSS3FJY1QxaVJNYndmNkZWcHJmWElwWUd0c2xabUZRdVU0VllvVGZGekNUeEN1NFZ3b1VFdHdkNVMwWg?oc=5",
-  "nguon": "Vietnam.vn",
-  "ngay": "2026-12-22T07:29:00+07:00",
-  "baocao": false
- },
- {
   "nganh": "Cảng biển - Logistics",
   "tieude": "MBS dự báo 4 doanh nghiệp cảng biển và logistics tăng trưởng lợi nhuận khoảng 20-23% năm 2027",
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaHk0MDR4T3c2UEFoaVdqNkx0dTZnMDFxZnc1VlFrX2pWcWR5NThHdkJTalN2Um5mNmhXMkxhQm9xX0JvNWhmZ0lZNWFBaDZiRFJkc3NDeEhIQy1hT2JoZlpYWDEyendQcUxLMjI4Zk41MUtFQklBWklEUXRwOG91WVZ1bw?oc=5",
@@ -2277,6 +2613,22 @@
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQS1dJVEVRUV9qTEMwTUxMSGhWQVBKaUdxQ2w4UFdHbzZ1TDk1WS1CcTNYanExNXdrTjQyVmZvaWlhVXlJWmtlak1rbDR1NmVGRE13ZVdoMUpfejZ1LW1lU0p4Y3JXTzFzeE5PS0VSLUxmbXVCR0ZJRF9sa3I5bUc5ZjdqX0ZFeUhtX2dQTlUwVGhIUF9RcTdLT0ROSTM0MnU3NWlpTWR3MmFpX21EOEV30gGrAUFVX3lxTE9UbEREN0swRjVTd2VXQnNSTnNzV3RTQU5TX1BjTFh5bUxkcnFiWHBreVloSjRTQzNfM3AwY3l0cEtJVUNRUG5qQjQzdG5sbDZTZG5xVG0zSHBJemNJZ1Y0cVJQN3Y0Qmc2R3N1cGYtRVJubmFGWk5pMm9TY2dzbTRIVDZpTU96NkRUelI2SndBNlppWi1veUN6Mmt4aUFuMmZiSFl6REQ0RlNqZw?oc=5",
   "nguon": "Tin nhanh chứng khoán",
   "ngay": "2026-12-22T06:41:13+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Công nghệ thông tin",
+  "tieude": "S&P 500 tăng liền 4 phiên khi cổ phiếu công nghệ duy trì động lực",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmxMWWdQaS1EN05MOWhKNmZMemN3dkc2MUswUXlxd2hBcExqVW5NckVqeXU2OHBNOTJTTUtIRGpuUmpETWxYdEZkcGRNQm5UNWwtLVJ6Mks3VWlLbktNcE9fWVBXWnpaWXNJOTFNVzRRMVBVZ3p6cGo0QnR5Z1I2MHFWTEpxdUxfN0ZsV2xJcThuSURzdDc1RTgxb28xNkRVUjVBZ3ZmVVJkQQ?oc=5",
+  "nguon": "VietnamBiz",
+  "ngay": "2026-12-22T06:31:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Cảng biển - Logistics",
+  "tieude": "Tạo đột phá để ngành logistics trở thành động lực tăng trưởng",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZmU0eWpidzRJaDh2MGxjRV85a2EwQmNONFhXQzJfellNRzdkbDBLQWFDRU5raW9YNG5FNk1zTkRZM3dzdG01QjVMOWs5bTZDaXptYnhmZnhCcjUzR3JIM3htbFliQVl3aXpfeTRkQV9VMDlMY0F3TkhyaDdaeVBxM3F5QmRKM0RhSkZWTVpybG9mLS1mLUMzdGxn?oc=5",
+  "nguon": "Báo Hànộimới",
+  "ngay": "2026-12-22T06:21:01+07:00",
   "baocao": false
  },
  {
@@ -2416,6 +2768,14 @@
   "baocao": false
  },
  {
+  "nganh": "Công nghệ thông tin",
+  "tieude": "Cổ phiếu công nghệ được khối ngoại \"ưu ái\" giữa sóng điều chỉnh: ONE tăng hơn 5%; VTC tăng 4,75%",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcDJhdTRiWXR6VFZQa2V5QnhWaEJCVzRLN0t2U0VuTE81cjQ2cTVRbG55MVpNUHJ6Qy1xeF9GZTdZaDQ5ZXpCLTlyQm5Gdi1UUmhjLWFfUWtwcUJCeDlZck5KR1I1cEpRVVpNWFlFbGNUSGJTQXJUV3BOZjEtZERzRWg3NUhWMlBxOTN3UjJYUFVRZlcxRUhFc0RVZ1R6Q291SDR3V2d5eExhUkF1REQ1RmlPdTlaNjEtUldIVnNRbUd5X1hZekE?oc=5",
+  "nguon": "Báo và Phát thanh, Truyền hình Lạng Sơn",
+  "ngay": "2026-12-21T16:17:00+07:00",
+  "baocao": false
+ },
+ {
   "nganh": "Điện lực",
   "tieude": "Giữ mạch nguồn năng lượng, đồng hành cùng quê hương phát triển",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNFUtcno1azJsNU1lYTlvOHByb3ZFSkpzTlNYamVSc3F6QldEakx0M1JMWi1WbHZpZTVfTDFsclRYVWtlREt6RXB5R0U5LXNVeG5OYkx5ZkIwa0g5OXpHWjdkTENiZzlXX2RGSDhhTlNMR1Q4V3YxM0JlYjF6MnE4THRTY093TE84bFBiMDJ1a3Y1SW44QjBiZVZzZw?oc=5",
@@ -2452,6 +2812,14 @@
   "tieude": "Nhiều đơn vị trực tiếp 'đặt hàng' thương vụ trong phát triển công nghiệp, hóa chất, khoáng sản",
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRU1OUTNhLWJRSG16ajVkT2pjeHZLQ3RLd2pZQjc3YVV0TVZsRkVha0ZFU1dUVlBTazVfRVJTRXRGZGRWTXBtN284bVhWQXFic1VKMWU5UHFpcnhhemk0SVlXVS1GZmF5N2s4M183cEpPTmtzcTZTV1VMS1R3d05GTjZjYnNZTllscG9reVRNUFhGcVpYQzVyY09ERHNMa1JKV1VvMDI5c2N0WXVRWmFiamdlbw?oc=5",
   "nguon": "Vietnam.vn",
+  "ngay": "2026-12-21T15:00:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "BĐS Khu công nghiệp",
+  "tieude": "Nhóm quỹ Dragon Capital trở thành cổ đông lớn tại một doanh nghiệp bất động sản",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUFdDM1AtYWZ5bFhCZDZ5U3AtUTE0OENsYlltb0JNMGpQVW1heEV0U3NReVp0U2MzMS1Ib1V4XzBPUEFaaV92ejJDUlkyZ3J3TlJKdGttVDJLeFRCRGxDcmptRlpHOUdraFBFZ0hwMmhRY2g5Ykhib2VHS0s0d29TSnJQMmRTTE4tZnBCMF9lVG9td3hTd2N0Q2thNVo5OWltM0hkbnhON0FzQ29VRmItUHMwamV2ZldjcHJjcg?oc=5",
+  "nguon": "VietnamBiz",
   "ngay": "2026-12-21T15:00:00+07:00",
   "baocao": false
  },
@@ -2656,14 +3024,6 @@
   "baocao": false
  },
  {
-  "nganh": "Chứng khoán",
-  "tieude": "Bà Đoàn Thị Đẹp chi gần trăm tỉ mua cổ phiếu Chứng khoán Bảo Minh",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTFQ5b0FkYllIU2Y1Z0JvX0xKOWxsMUFrYnBrWnpzdHlDcG4wY1RUajByNUx5ZmVGbm45Ukl5TnJBbm5KN3dBRGVNcXZudUV4REZDWXhKYTk4cWxaVExIM2JJTWF5RHBfdVhyeml2Nkt4QjNFeUVjMERyRGt3VGl4TDRkQ1diRl9QNmZWUzRiYmlIRjZ4UHl1NmNKOTZrejgwQ3ZVNVJqS0Njbms?oc=5",
-  "nguon": "Báo Tuổi Trẻ",
-  "ngay": "2026-12-20T19:45:00+07:00",
-  "baocao": false
- },
- {
   "nganh": "Công nghệ thông tin",
   "tieude": "Rủi ro nợ AI có thể lan từ cổ phiếu công nghệ sang hệ thống tài chính toàn cầu",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ2xXbGFxcU95aU5LRGFhYk95LWZpaVFyQ2pBRnFUTE1hN0wwRzZUYm12MlZHU29mc3d1Q3NkdmQ0ci1TNnlialZmbjBIX25EU2ZuX1d1ZTlqbHRaWW5XZ0E1U3BSZDdkS3JjRjVFSnQzZk5qZkdrSHZ4Wllic2dnMWVOYk1JNjhYWmc?oc=5",
@@ -2678,6 +3038,14 @@
   "nguon": "VietstockFinance",
   "ngay": "2026-12-20T16:00:05+07:00",
   "baocao": true
+ },
+ {
+  "nganh": "Chứng khoán",
+  "tieude": "Bà Đoàn Thị Đẹp chi gần trăm tỉ mua cổ phiếu Chứng khoán Bảo Minh",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTFQ5b0FkYllIU2Y1Z0JvX0xKOWxsMUFrYnBrWnpzdHlDcG4wY1RUajByNUx5ZmVGbm45Ukl5TnJBbm5KN3dBRGVNcXZudUV4REZDWXhKYTk4cWxaVExIM2JJTWF5RHBfdVhyeml2Nkt4QjNFeUVjMERyRGt3VGl4TDRkQ1diRl9QNmZWUzRiYmlIRjZ4UHl1NmNKOTZrejgwQ3ZVNVJqS0Njbms?oc=5",
+  "nguon": "Báo Tuổi Trẻ",
+  "ngay": "2026-12-20T15:00:00+07:00",
+  "baocao": false
  },
  {
   "nganh": "Dược phẩm",
@@ -2808,6 +3176,14 @@
   "baocao": false
  },
  {
+  "nganh": "Điện lực",
+  "tieude": "Tuổi trẻ ngành điện lực về nguồn tại khu rừng Trần Hưng Đạo, tỉnh Cao Bằng",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPekQ0aHRzcXNZbTU1SW14Z0JhcFdZbEJEX2ZXZkxESTQ4U3NhM1hJZTAydTlzMWVScUlLdnBZTDc3cVRvQlNPY0k3TGZQTWx4dE9QemVLVDRXWXZVSVBjRzNVdlVLVHJBOEFEX3M4dDhrTjU3dGFwQWEta2FTWm51SjU3bzdKZVdEb2YxcjhhMDZvZXkxd2dlZHNfOW4tamVlenhOVU9nV1NUeEg0Q1E?oc=5",
+  "nguon": "Báo Nhân Dân điện tử",
+  "ngay": "2026-12-19T16:04:49+07:00",
+  "baocao": false
+ },
+ {
   "nganh": "Cao su",
   "tieude": "Thiết thực chăm lo đời sống vật chất, tinh thần cho người lao động ngành cao su",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZnhHRnVVMzVwOFhNdjY2THl1MmhDYjNsUzNBUzRYT05YNXJCWFl1Zm8yaGtUYVduaXdYMzg1QWdFTTJpMHc3WUsxejBqbHh3ZFFtWnZoTVRmX25xWlV0azBtR1kxQm11d0JLR2oxcDZ5Z3pfanRvcjljamtiTm1LQ0RzMmZ2bE1zLV90THh2UkVhcS0wWEJWaVBfd2hoa05JTXFhbFZ6SlR5dlZTdFI0?oc=5",
@@ -2829,14 +3205,6 @@
   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQzVnYVgzNjdSM0xFdWVrMGdGRUsxMGdsdDJWcjZYeUxVVEVuSWwwMzd2ajJ6dHdKX3A4U1VjRkh2aXRqNGlvd3FmTWtxUUE3NktqWUVYNHR5ZGpPZEZzcHE5dDN5SGxOY3NrRkkwcmpscjB5SnFlUHZGb1V3RFNtbzc1OFB5ZmdwR1BOS1kwdFVLWExUYldCT2JpVjFteTZqc3ZqTkk2ekdxUElNZDJ0bjRhZzFlOENNMkZvbWVWbGVKYzNiaXV6ZVhwaERIc1pOWFl3?oc=5",
   "nguon": "Báo Thanh Hóa",
   "ngay": "2026-12-19T15:03:00+07:00",
-  "baocao": false
- },
- {
-  "nganh": "Điện lực",
-  "tieude": "Tuổi trẻ ngành điện lực về nguồn tại khu rừng Trần Hưng Đạo, tỉnh Cao Bằng",
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPekQ0aHRzcXNZbTU1SW14Z0JhcFdZbEJEX2ZXZkxESTQ4U3NhM1hJZTAydTlzMWVScUlLdnBZTDc3cVRvQlNPY0k3TGZQTWx4dE9QemVLVDRXWXZVSVBjRzNVdlVLVHJBOEFEX3M4dDhrTjU3dGFwQWEta2FTWm51SjU3bzdKZVdEb2YxcjhhMDZvZXkxd2dlZHNfOW4tamVlenhOVU9nV1NUeEg0Q1E?oc=5",
-  "nguon": "Báo Nhân Dân điện tử",
-  "ngay": "2026-12-19T15:00:00+07:00",
   "baocao": false
  },
  {
@@ -2869,14 +3237,6 @@
   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMy1HYUZWcHE0MEduVWpobktYMERJNVVhelJnbk11YmcyQWltUG5sV2JoMVFrSmhkQ2w3d2pCYjhCaVA3cXVkdEtJSmxaa1VLYUFTOHZnTTZyQU5nc1RRU2tlTW9kQTBlbjdHX3YzcEdpWHJRLXBtSkhvaktaSWVoOE40RnlmbzA0S2hTSFl5cU5hTTVvVTB3X05HZ2pGWVI1YkhxVXBQa0JvRVdLNHZOdE96d3BESFlfc1dyUmxVMkJLMHNoTEE?oc=5",
   "nguon": "Báo Cao Bằng",
   "ngay": "2026-12-19T11:36:36+07:00",
-  "baocao": false
- },
- {
-  "nganh": "Công nghệ thông tin",
-  "tieude": "Các chỉ số chứng khoán Mỹ bứt phá về cuối tuần",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkVkUzJYd3ZsSWRtUHVZMVJUOHN1bjRlRmpqOFFwNXN6OWp1VS1fNzlKTlRiOVc1ejJPc1JYemVZSTR3ZktNTlRRSGxMdWctSEFXZlM2OHZ6RGVMLVNFeXNvSTZIaUJFOUdhZGU0ek1kdi00LWtraXZoQnNFNTA2M0pNMHlacmVlSDVTQ1pFXzhYckk?oc=5",
-  "nguon": "Vietnam+ (VietnamPlus)",
-  "ngay": "2026-12-19T11:01:28+07:00",
   "baocao": false
  },
  {
@@ -2925,14 +3285,6 @@
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQm9tcUNjd2ktQjFjUFE4VFJkSHduX19waUxmelh5RVc3RXF0LVpPU2NqOXBoQ0pKbV9FM3NrZ19sUnRTYW5PTDNTYTVyZU1sTVFHVHEzd1ZVTnlKVnV4YUpGemI2SUw3VElycGh1WFMwLWRzOEowYUdPNXRXc0IyQVBWb1pLTjNIcjFPdWE5elJ0OFE5V0VtdjN1U05nb1BqUnJaUDJvV3FqT0hEMDFUY2hB?oc=5",
   "nguon": "Báo Công Luận",
   "ngay": "2026-12-18T17:10:44+07:00",
-  "baocao": false
- },
- {
-  "nganh": "BĐS nhà ở",
-  "tieude": "Chứng khoán giảm 4 phiên liên tiếp, cổ phiếu bất động sản bị bán mạnh",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWl1a3dVdlhBRzdvV3NDcC1YdHI5NWNrMU5lMl9LZzNtZXdGTTdwTkliTkdQX2wwWmk2V1lOSUk1Y1pDR213YVIyOTVoNjVoZzR6cU1uNS1fTTJ4ZXVzOUtTNnVFSUpDUUpQd2pQb2k1X0hwd1NoUXBHX0R5VFpaVU1GWVZJcUljRTlWZHFudUl1WldOUE1QSXMzcWpOdXIwNGg5UUxLV3g?oc=5",
-  "nguon": "Báo Tiền Phong",
-  "ngay": "2026-12-18T16:57:21+07:00",
   "baocao": false
  },
  {
@@ -2997,6 +3349,22 @@
   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRkFPXzAyNUhnUXZIblFtYi1rcEN0QWlKNWI2ZzVpZlAyc05xUV9UYTFJZ2toRldvNUFkSzJaZmNraXE2TDFqb3FJREJydGxOa19mR0dubmUxR2dCUFlPR0t0Y3ItWmZyd041OVE4T2NHQ01aRDZ1TF9uRU8yQ3RFNk1Fbw?oc=5",
   "nguon": "MoneyF",
   "ngay": "2026-12-18T15:23:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Công nghệ thông tin",
+  "tieude": "Các chỉ số chứng khoán Mỹ bứt phá về cuối tuần",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkVkUzJYd3ZsSWRtUHVZMVJUOHN1bjRlRmpqOFFwNXN6OWp1VS1fNzlKTlRiOVc1ejJPc1JYemVZSTR3ZktNTlRRSGxMdWctSEFXZlM2OHZ6RGVMLVNFeXNvSTZIaUJFOUdhZGU0ek1kdi00LWtraXZoQnNFNTA2M0pNMHlacmVlSDVTQ1pFXzhYckk?oc=5",
+  "nguon": "Vietnam+ (VietnamPlus)",
+  "ngay": "2026-12-18T15:00:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "BĐS nhà ở",
+  "tieude": "Chứng khoán giảm 4 phiên liên tiếp, cổ phiếu bất động sản bị bán mạnh",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWl1a3dVdlhBRzdvV3NDcC1YdHI5NWNrMU5lMl9LZzNtZXdGTTdwTkliTkdQX2wwWmk2V1lOSUk1Y1pDR213YVIyOTVoNjVoZzR6cU1uNS1fTTJ4ZXVzOUtTNnVFSUpDUUpQd2pQb2k1X0hwd1NoUXBHX0R5VFpaVU1GWVZJcUljRTlWZHFudUl1WldOUE1QSXMzcWpOdXIwNGg5UUxLV3g?oc=5",
+  "nguon": "Báo Tiền Phong",
+  "ngay": "2026-12-18T15:00:00+07:00",
   "baocao": false
  },
  {
@@ -3174,6 +3542,14 @@
   "nguon": "Baodautu.vn",
   "ngay": "2026-12-18T09:47:00+07:00",
   "baocao": true
+ },
+ {
+  "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
+  "tieude": "Long Châu là chuỗi nhà thuốc đầu tiên nhận giải ESG toàn diện",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRUs2WUFsSUliT2Q3c1Fqdm5wMmQ4SHlJV3BMN3JER0tIbUltaFQ4V1BoUUZoczJrWkJNdEFsUmg5LU9jbTJ3ZGpjZmZaV0d2Mkc5Y0Uybk5tTlJ3YzQ3djV2VDEzR3NUZEh2anpPYlRtTE1ZYzFXMlMxZlROME5WcDZpME1DdDd5anhXZlNZZmpsR19yd0t4WE55MA?oc=5",
+  "nguon": "Znews",
+  "ngay": "2026-12-18T09:00:54+07:00",
+  "baocao": false
  },
  {
   "nganh": "Công nghệ thông tin",
@@ -3528,6 +3904,14 @@
   "baocao": false
  },
  {
+  "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
+  "tieude": "DMX - Vietcap chọn Điện Máy Xanh là cổ phiếu ưa thích ngành tiêu dùng năm 2027, giá mục tiêu 130.600",
+  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUjFRak9XamlkcGE1OGRWZTdKbXp2WVN4VjJzTVFmOWJRS2RKZFpGOTg2N0s4V2xpRmxVZlZBd0hhR0dhYlZGWTJ3LTM5OFlxN1BwNFp3MTNacmNkdXhuYndUSk1rY1AwQl9DSXFBWmRYRWJvVVVOSXRoYzJueGNQLTVBNDhsYXJRUUhMakw4MFVaWGotZGpVVW1FZFdldVg1RDRrWkc1UUNtVEhleGJkQ0ZmcDB2OUFMVnJjU29qNXlvVWNUWE5BMHNSN1JZaEI4a3NwOEFB?oc=5",
+  "nguon": "24HMoney",
+  "ngay": "2026-12-16T15:17:07+07:00",
+  "baocao": false
+ },
+ {
   "nganh": "Công nghệ thông tin",
   "tieude": "Cổ phiếu công nghệ thiếu lực đỡ, CMG của Tập đoàn Công nghệ CMC góp phần gây sức ép lên toàn ngành",
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTUVTaFVGRWRTbFhnblR5NHMwbWFhMmZFaUVqc3BlTzNiN3FVVWJiODJDZnF1MVBpY1RwMEZMRVlyZXhZVmZUck9sZkdYblBlTHBLMnR1NEs0WlFTS1I4eDIyRU5aX25VNks2b2lZRFhqQnVUNHJyMUNHRFVZUlpZUm1ua0xHaGJwQ0Zuc0lQWXgxQ0NUOHAzYmpER2N6MnozOXVraklkU1Ntdnk2LVl5d1BFOURIUU5Nb1VYdHZaQWQ1M1FwYnhuZXVR?oc=5",
@@ -3553,14 +3937,6 @@
  },
  {
   "nganh": "BĐS Khu công nghiệp",
-  "tieude": "Thứ trưởng Bộ Xây dựng: Giá bất động sản đã được điều chỉnh, giảm 5 - 20% tuỳ khu vực",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcVJRSDBDYkVQUkhwUF8xTG9CVXlrRkE5WGlrTndwSU9tMVd5UlQ5a3NjWnFIcjRiT0VUalVfbWJXMnNCeVplNFpPWmZQX0phbmRuOEg2UzlOSnZMYk9xUXY3dGhtdFJFVFdDaE5WSUctYlBVR0lvbjFwUFZfMy1xYzBUamtXMXdSZVJkWmFYYzZLYmZVQVd3WmV6N3FhbHVXTkFTd1RmV2RHZDhNODV5RElsWEVKWGtDYnMyUktrNV9rdw?oc=5",
-  "nguon": "VietnamBiz",
-  "ngay": "2026-12-16T15:00:00+07:00",
-  "baocao": false
- },
- {
-  "nganh": "BĐS Khu công nghiệp",
   "tieude": "Dư nợ tín dụng 20,2 triệu tỷ đồng, bất động sản vẫn chịu áp lực thiếu vốn",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2Y5Z24yenBVMDNnLXZLOW9yaGF6bm5KMHpWckstUVBIdzBDSENUOHhZUFB5LXhuYS14U3lqNVVnZDlZZXdmQlNKQlZPanRPZV9zUE81Zlc0azVfelJVYTRrUVJ5R0s2a0VGOG82WWFoTC1oQTA3MkJfV0FyemtBbmRPcl84dWpmMm4xamNCcTJnVGk5eVkzUUZ5SDdoRVpzLXhPRXhxOHljLXk2OGhRcA?oc=5",
   "nguon": "CafeLand",
@@ -3572,14 +3948,6 @@
   "tieude": "Giá chung cư, đất nền tại một số địa phương giảm 5-20%",
   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN013OFoyOHdxdTVPR2tLcGNJeGpybWRmd3Jybllfek9UeEdQcDRtVU9LczBVVEc4NHhuRl9kVE5ZclBVUmJMSlF4OWl1NDdKOEFMMkpnb2ZOWUd5cEQ3aVNTcDZHOE03X3VvbVB3Unk4RmFjY1FXNk9zbVFKT2lSMUt6eGwzWVlDNUNxV3ZRRjJtNWhQSXhmSEVtVnI?oc=5",
   "nguon": "Laodong.vn",
-  "ngay": "2026-12-16T15:00:00+07:00",
-  "baocao": false
- },
- {
-  "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
-  "tieude": "DMX - Vietcap chọn Điện Máy Xanh là cổ phiếu ưa thích ngành tiêu dùng năm 2027, giá mục tiêu 130.600",
-  "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUjFRak9XamlkcGE1OGRWZTdKbXp2WVN4VjJzTVFmOWJRS2RKZFpGOTg2N0s4V2xpRmxVZlZBd0hhR0dhYlZGWTJ3LTM5OFlxN1BwNFp3MTNacmNkdXhuYndUSk1rY1AwQl9DSXFBWmRYRWJvVVVOSXRoYzJueGNQLTVBNDhsYXJRUUhMakw4MFVaWGotZGpVVW1FZFdldVg1RDRrWkc1UUNtVEhleGJkQ0ZmcDB2OUFMVnJjU29qNXlvVWNUWE5BMHNSN1JZaEI4a3NwOEFB?oc=5",
-  "nguon": "24HMoney",
   "ngay": "2026-12-16T15:00:00+07:00",
   "baocao": false
  },
@@ -3653,6 +4021,14 @@
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX00zVXBOOHdISDVERkpXV1lIcVlsMEtiNmpIemlfczJnUGQ4WlhVb2tIckE4amZTdVlyMEYxWldEWm1fLVdmSW4zV2ptZFhHUktTMW5NMlc1Z3Bjd0ljd3dwV2o5TlFLb1ZGMDhXQ3B1ak56VDkwZXVyRzEwNTFqQS1tN2dRRWNvTk5acVl6RWRLOTRpR042bVBDTi1RVS1U?oc=5",
   "nguon": "VnEconomy",
   "ngay": "2026-12-16T15:00:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "BĐS Khu công nghiệp",
+  "tieude": "Thứ trưởng Bộ Xây dựng: Giá bất động sản đã được điều chỉnh, giảm 5 - 20% tuỳ khu vực",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcVJRSDBDYkVQUkhwUF8xTG9CVXlrRkE5WGlrTndwSU9tMVd5UlQ5a3NjWnFIcjRiT0VUalVfbWJXMnNCeVplNFpPWmZQX0phbmRuOEg2UzlOSnZMYk9xUXY3dGhtdFJFVFdDaE5WSUctYlBVR0lvbjFwUFZfMy1xYzBUamtXMXdSZVJkWmFYYzZLYmZVQVd3WmV6N3FhbHVXTkFTd1RmV2RHZDhNODV5RElsWEVKWGtDYnMyUktrNV9rdw?oc=5",
+  "nguon": "VietnamBiz",
+  "ngay": "2026-12-16T12:50:00+07:00",
   "baocao": false
  },
  {
@@ -3848,6 +4224,14 @@
   "baocao": false
  },
  {
+  "nganh": "Công nghệ thông tin",
+  "tieude": "Tăng gần gấp rưỡi trong chưa đầy một tháng, cổ phiếu công nghệ này có gì đáng chú ý?",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbkVIRTg4NFVfS0dxTHNLekQyNWM0cFBHLTM1NXk3M2pYSWNpNVdqaDg0dmg2N3c4Yzk3bnc3SWZQODRlZEdFaFQzV3h5Y05pUTJVeTFpd01pVC04ZTJTNnNRSThqRU9fLTRaT2QwNGwxbUxlcmVjX2pGX0NSU0pTakxtSzFPSXE4NU90Y0sweklNLUY0WURMYjFjMk52NEM2a194WU5oZmgtQnp2QS1n?oc=5",
+  "nguon": "Tạp chí Kinh tế chứng khoán Việt Nam",
+  "ngay": "2026-12-15T15:00:00+07:00",
+  "baocao": false
+ },
+ {
   "nganh": "BĐS Khu công nghiệp",
   "tieude": "SSI hé lộ loạt cổ phiếu có thể bùng nổ năm 2027!",
   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFRGLWQ0WDNkaV95MXItLWpva053YVV5dHBNTkdYVjZNUjdHcHpiRlRRN0hjQjA4eVNmak54SFIwQmJDNHVGd3ZLbDB2ZjhxYjlMVTN3ODRaUUY3OHJtQm1CTW5Bb2F1SXE5UGt5ZENIRnFDODlMQmNlVF91ZENqRFhqZl9iNW9qWXVvamFYZ1dMZw?oc=5",
@@ -3869,14 +4253,6 @@
   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeWNhZ3AzYS12akh2ZjR0aEdQZEtwdGlYMzNXdTc0LXkzU3UzZzFBTGxPU2RYVDlJRjRjS3NCSmlqMnhzMWZkS1VJWmlBNzBXOHdBNm5oUjdvT3R2N3hTSEhlc2QwR0RXX0Q4SElDTTgzNVJNZ29vamxNdzhuWC1HY2hvaGdadExGc1ZEcUQ5b0lKMjlaS3cxQnFDaXV5TDRJN2cxMVE2aDZBNHU3Q2xXZmNTQy04VHhoOGZmOFFQN3ljcWF3RUxGeWc2dEVHWE5FVm1oTkZXYmE?oc=5",
   "nguon": "Người Quan Sát",
   "ngay": "2026-12-15T09:46:01+07:00",
-  "baocao": false
- },
- {
-  "nganh": "Công nghệ thông tin",
-  "tieude": "Tăng gần gấp rưỡi trong chưa đầy một tháng, cổ phiếu công nghệ này có gì đáng chú ý?",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbkVIRTg4NFVfS0dxTHNLekQyNWM0cFBHLTM1NXk3M2pYSWNpNVdqaDg0dmg2N3c4Yzk3bnc3SWZQODRlZEdFaFQzV3h5Y05pUTJVeTFpd01pVC04ZTJTNnNRSThqRU9fLTRaT2QwNGwxbUxlcmVjX2pGX0NSU0pTakxtSzFPSXE4NU90Y0sweklNLUY0WURMYjFjMk52NEM2a194WU5oZmgtQnp2QS1n?oc=5",
-  "nguon": "Tạp chí Kinh tế chứng khoán Việt Nam",
-  "ngay": "2026-12-15T08:28:00+07:00",
   "baocao": false
  },
  {
@@ -3916,14 +4292,6 @@
   "tieude": "Ngành điện Việt Nam quý III/2026: Nhu cầu và cơ cấu nguồn điện",
   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaaG5SX2NiRlpMMEdRM1RhYmQtczNHTTdaOUg2MlJJT0d0VUN0dnNjSEZWNkFHTllBb1BNWVBaeG9MNm5mZ2c0SERvUHBFU2FyckhSdzZWYzhSWDhBbG02ZU9BT3E5Q1FLMWc4?oc=5",
   "nguon": "VIRAC",
-  "ngay": "2026-12-14T15:00:00+07:00",
-  "baocao": false
- },
- {
-  "nganh": "BĐS Khu công nghiệp",
-  "tieude": "Cổ phiếu BĐS KCN 2027: Đón sóng FDI hiệu quả",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUWVaelVnaEx3c280T2RRaGRreVdfYmwzXzVGdEg4VkNpQ05hTWI0RTdya2xNSWd2bFc1Yi1Pak1GOE1tc3V1MXkyY0xRWFU2cXNfRnM0QXlHTkU3dEZQNkt6OHhZQnh3bE54ZlBUV2J2SE9CLXdqa3JzTk1UcTQ1ZnQ1MGJaVXRmTExOTU5JWTA1dWFheHZVRlBwYnFFdGM3dzN3eXF1cHdlTy1fQWNOZQ?oc=5",
-  "nguon": "VnBusiness",
   "ngay": "2026-12-14T15:00:00+07:00",
   "baocao": false
  },
@@ -4016,19 +4384,35 @@
   "baocao": false
  },
  {
-  "nganh": "BĐS Khu công nghiệp",
-  "tieude": "Mở rộng mạnh quy mô đầu tư, vì sao Taseco Land (TAL) phải thu hẹp mục tiêu lợi nhuận?",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOanY2Y0pBelZvVlJPQ1JjSnZISTNEenVWNUI3M2V5NllwaDFTUTBJenVmQ1FsNjgtOXY0Smxyd0hpTmtTZnJxT2FfVUpjRWdJZW1tNC1TWVoxb2pCa01uenFjOFJnd0RzdVNSRk8yNTFwV1EyX0I2OFFqVVUyYklqUXJn?oc=5",
-  "nguon": "MoneyF",
-  "ngay": "2026-12-14T15:00:00+07:00",
-  "baocao": false
- },
- {
   "nganh": "Hóa chất & Phân bón",
   "tieude": "Vinachem được vinh danh trong Top 30 doanh nghiệp xuất sắc năm 2026",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdU1GSnVralFJbEtEdzJmVV9YYmVaRVU5RDdvakNfRC1DcDdOMVE0eXJldGEwa0w3czE3QmE4djBEZDRaVjFlYW5SaVZsU0lwM1RSbEVZbUJjeTczbzNtVUJnSkM0eFZhMmVWV2d5S25Zd3lRNUU4c0UtZTA1eHFjWm5ybEFYQXNGN3dTUmdqbE5zUXJZQ3IyWWFXV0ZibkY1aFBGcGR3?oc=5",
   "nguon": "Báo Nhân Dân điện tử",
   "ngay": "2026-12-14T15:00:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Thép & VLXD",
+  "tieude": "'Ông lớn' ngành thép YC Inox chọn Việt Nam, hé lộ dòng vốn 1.600 tỷ đồng",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObEgyNTlmQ3AxT0cwOUJUWWd6d1lyRjA2ZzRyb1QwLW9WWThsWnJPSlI2Xzl1Y2tXSUV0andQWTh3SjVXc2czOXlQMUc5UlVZMTRhYmxmeEVld1JHN0xVQlUtU01UZEZob2czMlpjemRIbnV0dklsWUx6QW5KaGF0Y3N0RkNWR2Q4NFAyNDlzeGpnenpzQURaWmR6UFV2cmlzV2NTMklWZmtVMjQ?oc=5",
+  "nguon": "VietnamFinance",
+  "ngay": "2026-12-14T15:00:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "BĐS Khu công nghiệp",
+  "tieude": "Mở rộng mạnh quy mô đầu tư, vì sao Taseco Land (TAL) phải thu hẹp mục tiêu lợi nhuận?",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOanY2Y0pBelZvVlJPQ1JjSnZISTNEenVWNUI3M2V5NllwaDFTUTBJenVmQ1FsNjgtOXY0Smxyd0hpTmtTZnJxT2FfVUpjRWdJZW1tNC1TWVoxb2pCa01uenFjOFJnd0RzdVNSRk8yNTFwV1EyX0I2OFFqVVUyYklqUXJn?oc=5",
+  "nguon": "MoneyF",
+  "ngay": "2026-12-14T12:10:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
+  "tieude": "Central Retail rót hơn 2.000 tỷ đồng mở rộng hệ thống GO! toàn quốc",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYnhHdTFBUW5mTXQtMHhNWVhjV3BRR1o4X3dvdE50elhPYnNtS0ZRS1dla0djbWpKM2VSN0M4UFJ2c0kzWEpxYTR1aWgzVU0ybl9nSFJpSWo2dDg2dHZfUTh1SDNoQkxXQ2EyQ3Q1ajNnTi11R3FETURDS0l5SEdWekd1UVlCVFFnRlBncU00V3pOVFVSZF8wbTU0NjlDNUZi?oc=5",
+  "nguon": "Znews",
+  "ngay": "2026-12-14T11:00:54+07:00",
   "baocao": false
  },
  {
@@ -4040,19 +4424,19 @@
   "baocao": false
  },
  {
-  "nganh": "Thép & VLXD",
-  "tieude": "'Ông lớn' ngành thép YC Inox chọn Việt Nam, hé lộ dòng vốn 1.600 tỷ đồng",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObEgyNTlmQ3AxT0cwOUJUWWd6d1lyRjA2ZzRyb1QwLW9WWThsWnJPSlI2Xzl1Y2tXSUV0andQWTh3SjVXc2czOXlQMUc5UlVZMTRhYmxmeEVld1JHN0xVQlUtU01UZEZob2czMlpjemRIbnV0dklsWUx6QW5KaGF0Y3N0RkNWR2Q4NFAyNDlzeGpnenpzQURaWmR6UFV2cmlzV2NTMklWZmtVMjQ?oc=5",
-  "nguon": "VietnamFinance",
-  "ngay": "2026-12-14T09:45:00+07:00",
-  "baocao": false
- },
- {
   "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
   "tieude": "Bán lẻ Hàn Quốc rúng động vì rò rỉ 11,8 triệu dữ liệu, Lotte On chịu thiệt hại nặng nhất",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYVNpMDJQSGhYSjBIeDB0OTJKaDJEaFpqUGQ4UUg3SmpOdjE3d0s3b3NySEdXcEtMeHRCOVVDb2RhdldrQWJSRUotWnBfak03T1dNWW1hZE9KNl92S2RPVjA0dHYwWmZZdjZNc3c4NDhFUEpUUjYzZEJvRVdQNF8xYWZkOU5ESGFjSFJGNERSWWhBbnQ5WVVCX2ZZcG1DaWdvOGZkdFo5Yw?oc=5",
   "nguon": "CEO Economy",
   "ngay": "2026-12-14T08:30:07+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "BĐS Khu công nghiệp",
+  "tieude": "Cổ phiếu BĐS KCN 2027: Đón sóng FDI hiệu quả",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUWVaelVnaEx3c280T2RRaGRreVdfYmwzXzVGdEg4VkNpQ05hTWI0RTdya2xNSWd2bFc1Yi1Pak1GOE1tc3V1MXkyY0xRWFU2cXNfRnM0QXlHTkU3dEZQNkt6OHhZQnh3bE54ZlBUV2J2SE9CLXdqa3JzTk1UcTQ1ZnQ1MGJaVXRmTExOTU5JWTA1dWFheHZVRlBwYnFFdGM3dzN3eXF1cHdlTy1fQWNOZQ?oc=5",
+  "nguon": "VnBusiness",
+  "ngay": "2026-12-14T07:29:26+07:00",
   "baocao": false
  },
  {
@@ -4224,6 +4608,14 @@
   "baocao": false
  },
  {
+  "nganh": "BĐS Khu công nghiệp",
+  "tieude": "Bất động sản công nghiệp Hưng Yên: Cơ hội phân hóa theo hai cực phát triển",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVEJUd0RqS1NvRVhQMDFvM1pVVUEwb2pWZzRaai1QeHRDYmxjRlgtSlNmd3AwSy00VDBxckVZa1BySHdreVRLeVA3UXBEX19ZTmxwVHRwaVczT3laMW85WkZGVVJMVkVyVUUzNDM1eEI0TXVSdVhVS3diVFZMVlRkQzhRVkYyMEx0d3lFUko3aFNUbjIwTjBReWhfOUZvX1dIX3VBRmFPNGdReWVWUzFScXBrRmFieEZ1ck0tN2dVckPSAbwBQVVfeXFMUGJ5NVVtT2FlMVU4YW9rdkJ5R2NYQlZEcUJOUmRiNU90Umxac05PbjhTNU10bnFHX2cyYTVmSnFNMHZuTGwwR1hBYndTcnY5S0VHNXNpajRrZ1diTzJDbGU3RW9PM2w4Ui1lbmF1akN0OVZRRjJkaWktS3ZuVmloN2J0ZHYtV1I2dDBNRUN6c1UzNmVOT21NZFZyVGE4R0h5YUNRUkFwMTdBVkZPRzNBOWlYZUVsUFR1T0tyN0o?oc=5",
+  "nguon": "Tin nhanh chứng khoán",
+  "ngay": "2026-12-13T08:21:15+07:00",
+  "baocao": false
+ },
+ {
   "nganh": "Điện lực",
   "tieude": "Ngành điện miền nam bảo đảm an toàn lao động trước, trong và sau Tết",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTjdOX2kzcFhma3gzSXlWbWpQTzJjbFlDNkFyaElfQzZFeVVEOG04aXNRTENFRjA0MnN2ZnlweTJPUmlhRDdheXFEWEpHUG9DQzRLaVktbFI3RzVUU28wR0d6M3hsaHY2c0dURW5LU1RxdEN4UDFDWUhVMXY1bVdfRjBJbXZCdXhXWFl5WEU4NFV1X3YweUFsS1o5U3FwUEQxUkZRY053?oc=5",
@@ -4244,14 +4636,6 @@
   "tieude": "Bất động sản công nghiệp tuần qua: Phú Thọ duyệt KCN hơn 3.642 tỷ đồng, TP.HCM định hướng bổ sung 11 KCN mới",
   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc3ZGZ3VKbnB5dnFYMHpNd0ctRG1QazJSQk43NTVoalY2SE9naDdrVE5IeEM4UC1RbnFibF9SWTNPTU5hQm1lZ0M1dF85WFZKVXhGc2kzZ1FzaHFGR3dPbU5MTl90dVdZZEpnUE5tZ192S3hhOVROY1AtY2ZVaVVmZk9RWU44SGdTa3lNaWJJSldjZnJSRXBkNkQyYzVhejh5YXNuNnR3NV92bllCZmtWc1lsczZsaUhIdlB4cVc4Z2l6M0dDSnlMV3hnQVdQNTFmUDZjcElYTW9ZZDN0?oc=5",
   "nguon": "CafeLand",
-  "ngay": "2026-12-12T15:00:00+07:00",
-  "baocao": false
- },
- {
-  "nganh": "BĐS Khu công nghiệp",
-  "tieude": "Bất động sản công nghiệp Hưng Yên: Cơ hội phân hóa theo hai cực phát triển",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVEJUd0RqS1NvRVhQMDFvM1pVVUEwb2pWZzRaai1QeHRDYmxjRlgtSlNmd3AwSy00VDBxckVZa1BySHdreVRLeVA3UXBEX19ZTmxwVHRwaVczT3laMW85WkZGVVJMVkVyVUUzNDM1eEI0TXVSdVhVS3diVFZMVlRkQzhRVkYyMEx0d3lFUko3aFNUbjIwTjBReWhfOUZvX1dIX3VBRmFPNGdReWVWUzFScXBrRmFieEZ1ck0tN2dVckPSAbwBQVVfeXFMUGJ5NVVtT2FlMVU4YW9rdkJ5R2NYQlZEcUJOUmRiNU90Umxac05PbjhTNU10bnFHX2cyYTVmSnFNMHZuTGwwR1hBYndTcnY5S0VHNXNpajRrZ1diTzJDbGU3RW9PM2w4Ui1lbmF1akN0OVZRRjJkaWktS3ZuVmloN2J0ZHYtV1I2dDBNRUN6c1UzNmVOT21NZFZyVGE4R0h5YUNRUkFwMTdBVkZPRzNBOWlYZUVsUFR1T0tyN0o?oc=5",
-  "nguon": "Tin nhanh chứng khoán",
   "ngay": "2026-12-12T15:00:00+07:00",
   "baocao": false
  },
@@ -4408,6 +4792,14 @@
   "baocao": true
  },
  {
+  "nganh": "Dược phẩm",
+  "tieude": "Chứng khoán tuần qua: PNJ “cháy hàng”, DCL giảm sàn 17 phiên liên tiếp, một cổ phiếu bluechip bị “xả” gần 2.000 tỷ đồng",
+  "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ3QxQjA5YjllVmdXd2JzQXBYbUtWTW1TZlFvaWJoM0xBTWlyYWhyRHJucjBINkhwV21rQndWWGQ0VXMyVlJaVEV5ZUFUUDZ5LTV4cG1GME1RMWg0NWROMDUzcEdKUzdPazc1allIdlV0Q29lRm5tcFRsbmlFTjZSaUI3NmxISEZsRE1Ya19OZEVfVFoxbU5qdTU2aHJDNk4zZnU3VEpDY2xHN01Ya1pKZTdnN2ptV01NRklXeDBzNV94MTBMei1rUWZLWkVEYVJaR2F5MjVkb2ZDWGVwVjNXZA?oc=5",
+  "nguon": "Tạp chí Nhịp sống thị trường",
+  "ngay": "2026-12-12T15:00:00+07:00",
+  "baocao": false
+ },
+ {
   "nganh": "Ngân hàng",
   "tieude": "Ngành Ngân hàng Hà Nội: Tiếp sức mục tiêu tăng trưởng hai con số",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZXh4ekY5Y1gwVnFHb3EzNjRwWnJPTVg4LXdkWWFHZzJqb041YlJuajZ6ODk3NUdwMWhPT3hDRjFWLTdtdnI1OXpVbXZ5cGFsdmlFeUY4djJDenRRUml5NXRLX2p0VUxhX0t4T1c1VmR2TUV1QzdhRFpST3BPdHgwYTh5YzJna0JndUxyVEVOLTB1Y0pPYkVyc1FVMldWWVh6Z19FVw?oc=5",
@@ -4437,6 +4829,14 @@
   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdzNZQW15VkFraHBaa3NhTFhWNll4LTc4UjM3emY3enZDaWpVREtfYkdtSlhhOHoxa09yNDJkbWtTSUtwLWNWTUNRMkM1VUNUU3NlVmtkeTRsdlo1VGU1MEZOYVhRVldwNHJBd0Y4RzBWcGhRZ2l3ZHJoSW1CVXRPRWJXU3ZSU0JYN3FzcFJrZnpYaHJkd0VPMHJkYUxsTUU4Y1phbEc1QzV6UFhrMWV0bHpEcGsyQ1NXSHpDRi13?oc=5",
   "nguon": "Giáo dục Thủ đô",
   "ngay": "2026-12-11T20:17:01+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "BĐS Khu công nghiệp",
+  "tieude": "Bất động sản 2027: Doanh nghiệp đối mặt nhiều áp lực",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUQ2Vnd2b1MwTnlfS2pmWkxCSXZyM0pQUDRzV1A3OC1MdDNQY2VyTThVLWtlTGpYUDB2V0xyeVJZTVd4V25HczVYMUlZdnFFLVhCb05mNnNjWkNUODVuOTcxQTR6R1pXdG02NGUwX25VcEVremZwTkRKOW1McVR5UHBXWEVsN0ROMl8xWmhuamtBM0ZTZV9QRElfM3N3QQ?oc=5",
+  "nguon": "Báo và Phát thanh Truyền hình Hà Nội",
+  "ngay": "2026-12-11T18:21:00+07:00",
   "baocao": false
  },
  {
@@ -4516,14 +4916,6 @@
   "tieude": "Nhóm cổ phiếu khu công nghiệp: Cơ hội tăng trưởng từ làn sóng đầu tư mới",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMkdEOUZsTXQtbHBwcW1fTUtjNUhvZ0x2dEh3cTRiTGlPbXBmTnM0V25FeVEwcm03MUR0cmc1MDFjdGJKX19TdXpGTkdqOHRtRjljTmM4bFlpTTdwdjBITWR1WWxlTjI2em5LT1NxdjlHalFSclVFQVhTOVhRalBsdU9xcmlqeGhyeG01MVBjLVpla2FNWV9scWpNbFNlaDFpMmNIb0xUaW5wc19ONUxR?oc=5",
   "nguon": "VietnamFinance",
-  "ngay": "2026-12-11T15:00:00+07:00",
-  "baocao": false
- },
- {
-  "nganh": "BĐS Khu công nghiệp",
-  "tieude": "Bất động sản 2027: Doanh nghiệp đối mặt nhiều áp lực",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZUQ2Vnd2b1MwTnlfS2pmWkxCSXZyM0pQUDRzV1A3OC1MdDNQY2VyTThVLWtlTGpYUDB2V0xyeVJZTVd4V25HczVYMUlZdnFFLVhCb05mNnNjWkNUODVuOTcxQTR6R1pXdG02NGUwX25VcEVremZwTkRKOW1McVR5UHBXWEVsN0ROMl8xWmhuamtBM0ZTZV9QRElfM3N3QQ?oc=5",
-  "nguon": "Báo và Phát thanh Truyền hình Hà Nội",
   "ngay": "2026-12-11T15:00:00+07:00",
   "baocao": false
  },
@@ -4717,6 +5109,14 @@
   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSERQZ1hSQi1VdDl0ekV4bTVjUExvVjdsQ1hoZE8tV2E0dTlXeF9ob0JFWFVWX0FKLVRyX2x4SUhadnRTWTh1ejQ0dkw3ZGF2MkVGV0hDcHFTNkhhbnRXN2JwaWdibExDZmNWMGc0Sk1wdmQ2clZNZmlCX2otSklyY0EzWUVGQ2kycjhFb2gtajJoSldSdzF5clB6NENXcExRZFQwZmVEWVhHNThGMTRXN1hJemZQSXFOVlE?oc=5",
   "nguon": "Thanh Niên",
   "ngay": "2026-12-11T11:56:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
+  "tieude": "AEON Việt Nam đạt Top 3 Doanh nghiệp bền vững trong lĩnh vực Thương mại - Dịch vụ năm 2026",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYTNFOE8tdzZFTnF1VFJyak1WZlZBblRSR1N3S3FnRGRMZzFmYl94NndRZFhaMGVRcmRCSW16SlJ5clVDNFo2Y3czYXJfZVBGQ0d5bEdaRklsNlE2OGxiT24yUXNNOXBISXpfai1QS1pWMDgxZEpSakVFMGhlb0k4dkx5ZnU3M0h3LWxyZGVYRm1MSTBOMVEtcDhPb1BfSGJEMEdnYTN3VXhnelNSeVRZSml4dGJOaXRRa3AwM1VnYzBTWS14dGc?oc=5",
+  "nguon": "Tạp chí Công Thương",
+  "ngay": "2026-12-11T10:46:00+07:00",
   "baocao": false
  },
  {
@@ -5024,19 +5424,11 @@
   "baocao": false
  },
  {
-  "nganh": "BĐS Khu công nghiệp",
-  "tieude": "FDI lập đỉnh 17 năm, cổ phiếu bất động sản khu công nghiệp nào hưởng lợi?",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZGdCeFJ0WWI3ZTREb0U2STdHVTdRRnNsYk9Id3FKWjFWZDdDMGRVNkJmMXpRQUNXdjlXRF9zQTBrLXZXXzlRT2dnZXNEbnRUWFVRQnJaX3Bxbmh6UEZDY3BpTmRyNWpWZHdmZmJDdjVQT0diOWtRdmxadWoza293UHVUZS1xcUhDSC1YVkFhMkV6cGctSFE2MC1RZEVWZ2lEbGtnRGx5Z2Z2QQ?oc=5",
-  "nguon": "Tạp chí Nhịp sống thị trường",
-  "ngay": "2026-12-10T15:00:00+07:00",
-  "baocao": false
- },
- {
   "nganh": "Điện lực",
   "tieude": "[Infographic] Sinh viên theo học ngành điện hạt nhân được hỗ trợ những gì?",
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMktfc1QtcG1pMkk3YW1YOE90UFdwOW1DXzc5b2tzS1JWbjlVQ0xaRXdPeXM0c2tHQk85UmFxYkVGaFR3dkhKYkxSODBjZGpTaVprdE9tZVNOdmd1S0FraGtrd3VLdnRNcDlwNHVLOWJ0UkxFTlhrY1RwdU9aUjViR1Q5RmRIOXN3cGVOQl9sUjlQRldMRVY4aUZ4eDV1bkVCTkhtejQ3TzBtajJwY2c?oc=5",
-  "nguon": "Báo Đồng Nai điện tử",
-  "ngay": "2026-12-10T11:54:00+07:00",
+  "nguon": "Báo Đồng Nai",
+  "ngay": "2026-12-10T15:00:00+07:00",
   "baocao": false
  },
  {
@@ -5044,7 +5436,23 @@
   "tieude": "FDI lập đỉnh 17 năm, cổ phiếu bất động sản khu công nghiệp nào hưởng lợi?",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZGdCeFJ0WWI3ZTREb0U2STdHVTdRRnNsYk9Id3FKWjFWZDdDMGRVNkJmMXpRQUNXdjlXRF9zQTBrLXZXXzlRT2dnZXNEbnRUWFVRQnJaX3Bxbmh6UEZDY3BpTmRyNWpWZHdmZmJDdjVQT0diOWtRdmxadWoza293UHVUZS1xcUhDSC1YVkFhMkV6cGctSFE2MC1RZEVWZ2lEbGtnRGx5Z2Z2QQ?oc=5",
   "nguon": "Tạp chí Nhịp sống thị trường",
+  "ngay": "2026-12-10T15:00:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "BĐS Khu công nghiệp",
+  "tieude": "FDI lập đỉnh 17 năm, cổ phiếu bất động sản khu công nghiệp nào hưởng lợi?",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZGdCeFJ0WWI3ZTREb0U2STdHVTdRRnNsYk9Id3FKWjFWZDdDMGRVNkJmMXpRQUNXdjlXRF9zQTBrLXZXXzlRT2dnZXNEbnRUWFVRQnJaX3Bxbmh6UEZDY3BpTmRyNWpWZHdmZmJDdjVQT0diOWtRdmxadWoza293UHVUZS1xcUhDSC1YVkFhMkV6cGctSFE2MC1RZEVWZ2lEbGtnRGx5Z2Z2QQ?oc=5",
+  "nguon": "Tạp chí Nhịp sống thị trường",
   "ngay": "2026-12-10T11:15:01+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "BĐS Khu công nghiệp",
+  "tieude": "Bất động sản công nghiệp và cơ hội từ “dòng tiền lớn”",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTWo4T1A0TkZNQWc5RF82bmVkdGtaMkoyTUpReXZ5NU5IWjdtSlJKa0RSWkZyWDdxTjY0NTlub3d0V2o0cUQxNkN4RG5Bck5Yc2M3d3gyWHk2VUZKTGZud1d5T3F4bkZrVXZxbExZUng4dU9WVVRDRHpwQWpldVExQkItNGpOQms0b3RhTzZfUDJSQzlNa3hESGhSYmphQVhMT0Rn0gGfAUFVX3lxTE1QV2txbWZLNm10akJDSW1LTTRmSU9ibVp5YWYwUzNTUUllZ2EzVXJTTDhEXzdXejlPc2RlYlYyM3FOT093anNmc09UY1NJLVlJYzNBbWZVWnZWRHVKcF94TmxHU1pIU1hVQTJnQU5WdmY4UUVNREItd2FBMTYtbkYzakhrZVNCVzc1WjJyU0dPdTdYc0p2dVN4UXdUb3hHUQ?oc=5",
+  "nguon": "Tin nhanh chứng khoán",
+  "ngay": "2026-12-10T11:11:29+07:00",
   "baocao": false
  },
  {
@@ -5092,14 +5500,6 @@
   "tieude": "Ngành Điện ứng dụng AI ngăn ngừa nguy cơ cháy nổ",
   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUlhlWnE5eUYzRTlRS0dOVjkyM3d4Zjh5emVvYmEzZWtPZUJucE1QTUoxN1NBSWpmMVdmdDRadkJITW5ENEpUMVB4bnduNnhha1BwZEJLTnVWWXppM3RUV1JYa3VBMkR0SVAxZ1hNQkdGaDA4UFVTWTRKZ1AzWDR5Y3hpZHBFRkVy?oc=5",
   "nguon": "Báo Hànộimới",
-  "ngay": "2026-12-09T15:00:00+07:00",
-  "baocao": false
- },
- {
-  "nganh": "BĐS Khu công nghiệp",
-  "tieude": "Bất động sản công nghiệp và cơ hội từ “dòng tiền lớn”",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTWo4T1A0TkZNQWc5RF82bmVkdGtaMkoyTUpReXZ5NU5IWjdtSlJKa0RSWkZyWDdxTjY0NTlub3d0V2o0cUQxNkN4RG5Bck5Yc2M3d3gyWHk2VUZKTGZud1d5T3F4bkZrVXZxbExZUng4dU9WVVRDRHpwQWpldVExQkItNGpOQms0b3RhTzZfUDJSQzlNa3hESGhSYmphQVhMT0Rn0gGfAUFVX3lxTE1QV2txbWZLNm10akJDSW1LTTRmSU9ibVp5YWYwUzNTUUllZ2EzVXJTTDhEXzdXejlPc2RlYlYyM3FOT093anNmc09UY1NJLVlJYzNBbWZVWnZWRHVKcF94TmxHU1pIU1hVQTJnQU5WdmY4UUVNREItd2FBMTYtbkYzakhrZVNCVzc1WjJyU0dPdTdYc0p2dVN4UXdUb3hHUQ?oc=5",
-  "nguon": "Tin nhanh chứng khoán",
   "ngay": "2026-12-09T15:00:00+07:00",
   "baocao": false
  },
@@ -5312,6 +5712,22 @@
   "baocao": false
  },
  {
+  "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
+  "tieude": "Retail AI Day 2026: Thúc đẩy ứng dụng AI trong kinh doanh bán lẻ",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFo3dVFLdGNsTHBBU3ZWLXdnbGRnNHhlNnVoX3ltUzNLdkZxWFJxWVNGSkVTNlBBdXBVSTJHWGlOdUwwRnlNdm1od0tjVGNSWm01ZVlVbkZEZ29ISmI3SkhzYkZEd0FNRUw1MFF6eE5aNTJkWndHQVZmc0lJWFN1dUpUWFdyb1A0bzJ5SmJtd0QtT0JqMXlacmVabjM?oc=5",
+  "nguon": "Baodautu.vn",
+  "ngay": "2026-12-09T15:00:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Dầu khí (thượng nguồn)",
+  "tieude": "Một số cổ phiếu cần quan tâm 10/12: Cơ hội tiềm năng với TPB và PVD",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc0JyMVlpNXNhek12cXZMSF90YmZCQ055SnFieVVpUTQyNkkxazNydnlMLV9nWmhuRzBDcEk2bHM5SWh5VzIzdlZhSGRlWWFBSWUzbmt4eV9MMDRKanlUTVp6eGVtVlFWZS0xTXdpVHA1LVlNcEVVOEF1NzZFQmZXNG9PMkx1Q0F6VVdqNmJRdkt1d3pZR0haRjhLZXBWOFNpUU42R1VBb0xobWM?oc=5",
+  "nguon": "VOV.VN",
+  "ngay": "2026-12-09T15:00:00+07:00",
+  "baocao": false
+ },
+ {
   "nganh": "Chứng khoán",
   "tieude": "VN-Index bật tăng hơn 15 điểm, cổ phiếu chứng khoán đua nhau tăng trần",
   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTU4xT1pHUVMtc2R4bHZmeE9ZQzN0bGdOSEpKZ25YeFBleUZ5ZUpKTmNlVkdPOU9DWHFGU2NFX3F3Z3YtNk1rWEhnNmZlRlRXYzdlUFcyTHgwWDZJM1lRcm5Vc2ZOYnhLOWw0RDMzLVNobWM4OFBRTURVUzVfQWk3ajZQV2J3dHk5T2pFSzdrYV9xRDlZdnJkdm55WWlVRGNibmpwQQ?oc=5",
@@ -5341,6 +5757,14 @@
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTlZ2M0F2SjFHU09Kd2pOakhMWUh0RGRGTkE0X01adU95NnotMHFIVzg1UHIxTDdxQVl6aHRCMG85Q3JNRThhNTBMQTlqWEZTR0JLSTd3d0NncTM4WFUzQWZGbTQzNmd0REZ2cU1ValZibUdETGdMaGhKZzhsRG1vbGpQbW9oUGF5WnhVYTlOOXBBblp4NkpLTDFRaThNMkdTYXZoMEFOdmp1UGRH?oc=5",
   "nguon": "Thời Báo Ngân Hàng",
   "ngay": "2026-12-08T17:28:56+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
+  "tieude": "Một cổ phiếu bán lẻ bất ngờ bị khối ngoại rút ròng gần 2.000 tỷ đồng",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeDJOSEdJbUU5VHByc1A2dDR0M2Mya1VhcDBNNlJqWUduMGFmY1ZIbWV6MUZqZjg1NTVnc3lRZ3RmT29NLXUzS2lpX0pyN1dLcTZ1Y0c1RVRxWk5TeW5DZ0JfM01TeGhTak0xaDUyaHhwa3g2RVp2WFJKa2Uxay05WHVNaWI4X2lvRkVISV9GYmdpeFJCNTNMb1V0cw?oc=5",
+  "nguon": "Tạp chí Kinh tế chứng khoán Việt Nam",
+  "ngay": "2026-12-08T16:12:00+07:00",
   "baocao": false
  },
  {
@@ -5380,14 +5804,6 @@
   "tieude": "Thị trường bất động sản: Khó khăn trước mắt, ổn định dài hạn",
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHJBS2NJV05Hc2lVUlRWcFJlbnhEVW9aQVI0bzV5NjhGb1B0WDAxTEFMWnV5cGd4ZEpvZ1N6S0FjemZvM1c2SkdCN3dCNzd4TkFlRnI5cS12MXgyc3N3YVhlWFl2RUxDTzlJekF0bS11Rmt4d2hPMUpUY3d6TFpqb3dEN0NPdFJwQ2xsd1ZtVDctU2NnTVZvdk5INnhFZlFLZ0pYNXQtSklFMGhZ0gGoAUFVX3lxTFBJS242VTVRU29MV1hoQ1huRElhUjlFVG1mY0ZFcmVtaGx0SUl0QjFKdmo1ZkNTV2NFXzJlRElFNS02RUEtemhzRjBUbDBFYzFiTTlXYjBDYzk0TW5YTlgybU5Ea0JiVmFOdzd5QTRJdmtnUlJ5TTFyTWZoNTFHbnlhbndMRGppd0lKSlIxSDBKTk9pS2JYS0tUVE1OZWdSYW9XcDFmdWpicg?oc=5",
   "nguon": "Tin nhanh chứng khoán",
-  "ngay": "2026-12-08T15:00:00+07:00",
-  "baocao": false
- },
- {
-  "nganh": "Bán lẻ & Tiêu dùng thiết yếu",
-  "tieude": "Một cổ phiếu bán lẻ bất ngờ bị khối ngoại rút ròng gần 2.000 tỷ đồng",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeDJOSEdJbUU5VHByc1A2dDR0M2Mya1VhcDBNNlJqWUduMGFmY1ZIbWV6MUZqZjg1NTVnc3lRZ3RmT29NLXUzS2lpX0pyN1dLcTZ1Y0c1RVRxWk5TeW5DZ0JfM01TeGhTak0xaDUyaHhwa3g2RVp2WFJKa2Uxay05WHVNaWI4X2lvRkVISV9GYmdpeFJCNTNMb1V0cw?oc=5",
-  "nguon": "Tạp chí Kinh tế chứng khoán Việt Nam",
   "ngay": "2026-12-08T15:00:00+07:00",
   "baocao": false
  },
@@ -5968,6 +6384,14 @@
   "baocao": false
  },
  {
+  "nganh": "BĐS Khu công nghiệp",
+  "tieude": "Bất động sản công nghiệp: Thu hút FDI thôi chưa đủ",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUEdjam5sOWRHU01GVEp2RHdfUFpQSU1iVXIwS2YyMm5KTWpJUFdNX3Bvc19qcUlXR3VEdkZpYk9OZm5hdjRIOEVJTmRfQzM4aVFQQTVJeHBieks5M0NKWmY2aldJVldqUVBub2ZzS29Ma2UyS21YTnFtcjJaRUhTOXlGc3RORjZtaVdjb1dINDhIUQ?oc=5",
+  "nguon": "VOV.VN",
+  "ngay": "2026-12-05T15:00:00+07:00",
+  "baocao": false
+ },
+ {
   "nganh": "Dầu khí (thượng nguồn)",
   "tieude": "PV Drilling nhận cú đúp giải thưởng tại Cuộc bình chọn Doanh nghiệp niêm yết 2026",
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcURxSElxcHlHSDc4WWVUUlhNWDZqSm1ocndHY2JMUUljNFBFRE5FWW9BcGRMSndhTkNHT3huUTlCWW9Cek45a3l0YVBqbzN6eXNjMzcwU0RsT0lyb3ZaRmhWTzNxbUYwX3VJSDctM0h1U0ZfUkx2SmNPRHlydXM1TkM2OFVlVmo5ZWJLTHRGOHo3U3pQMG9xV1NWWVhFSF9ISkh1R2k0THhBQnpZWVpRVFJ1WEU0ejRNSHpuQUlXN0NGLTlFU1Q4?oc=5",
@@ -6368,14 +6792,6 @@
   "baocao": false
  },
  {
-  "nganh": "BĐS Khu công nghiệp",
-  "tieude": "Bất động sản công nghiệp: Thu hút FDI thôi chưa đủ",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUEdjam5sOWRHU01GVEp2RHdfUFpQSU1iVXIwS2YyMm5KTWpJUFdNX3Bvc19qcUlXR3VEdkZpYk9OZm5hdjRIOEVJTmRfQzM4aVFQQTVJeHBieks5M0NKWmY2aldJVldqUVBub2ZzS29Ma2UyS21YTnFtcjJaRUhTOXlGc3RORjZtaVdjb1dINDhIUQ?oc=5",
-  "nguon": "VOV.VN",
-  "ngay": "2026-12-04T15:00:00+07:00",
-  "baocao": false
- },
- {
   "nganh": "Thép & VLXD",
   "tieude": "Tiêu thụ thép năm 2027 dự báo đạt 41,5 triệu tấn, Maybank đánh giá Hòa Phát (HPG) chưa chịu áp lực lớn từ VinMetal",
   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc1hIR1p0azh4YTU5WGFYLUlzOGVqWmwzaTlEamVXOG5CdkhRVHpkMXJ5S2p6d21tZ0s5bEZOam42LXExcldRQTBLUkZNNm41a2lRYkdyQjUtaks1YXlwemRSUUVoN1ZDZDZmNDdzd2FTUTlnY1hGSTl2cFZvajRGSVdYa2VZdGFPbENBUkgtZUhCeDA2S2tSdV9JTHRWUHM1TlljMUIxLTJQcFotUnVnUVdOTkFIaHM1NlJQcjRuUnVIRTg1M2NmNVZ5ZzFCWllZaVNMd2tDdzB2TUh3OHVfU2h4aw?oc=5",
@@ -6432,6 +6848,14 @@
   "baocao": false
  },
  {
+  "nganh": "BĐS nhà ở",
+  "tieude": "Thêm cổ phiếu bất động sản rơi tự do ba phiên liên tiếp, một công ty chứng khoán nắm 14,5% vốn",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV185MmFLUlZoTVUwTkh4X2ZGNGdpUUFVOEowSkZzMmE4R1A5UVZheTc5MFdzMy1manBCN1dneVBfeDZnR0VoakplakI1bkF3RXVTY3VUblBmelRDalVBTVBMbENWanhCVmx2UTFaY19zMGttaF84TzlRY1l3c1RyVTliSXUxY252RHhoSGNtdmE2bzNUOTFnVmpEOXI1QUJEV3VjTUdNQjVOeDJNUVpHUkhxWGl0R1djd29xRTVYNUNVcnpLemlCYndPQTRTUQ?oc=5",
+  "nguon": "VietnamBiz",
+  "ngay": "2026-12-03T16:16:26+07:00",
+  "baocao": false
+ },
+ {
   "nganh": "Điện lực",
   "tieude": "Ngành điện TPHCM triển khai nhiều hoạt động tri ân khách hàng dịp cuối năm",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjYyNE0xNktpQ2xIWGpTamN3dTQxTUxjbzNZQkFiaXJjbGJmY3FTUGpUVkUzMlRUM0cyOUlsQnczaXlZbjV4VkRxVjZNUGVQNkw0SHFqaXM0ZlNBdlEybmJnMmU3WkVkVDU1d2NhN3dOMHFQakVxa09LZ0tqb29PbUdoaEJhbDVJNjZsS2NSS0x3cmliNGtycmFQVmNidnBmTE9zYzhwQmFHZE5oekNrcnc5Q3E?oc=5",
@@ -6468,14 +6892,6 @@
   "tieude": "Savills chỉ ra những yếu tố quyết định sức cạnh tranh của bất động sản công nghiệp Việt Nam",
   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdzgyQjZNcG00aGhsTHNKMzdfa2s1UjAyYndmUVVDSFozWXpRUXFES3dyM1NUaFVQV1VBQm51YUlGdlZvN0hmNk42Q2hlQ1F5cUozb1J3bWM0MU9mamE2Z2c5dkV3VG9BX3YxUEVqcW80OE5HMk9tWHo1Vm00ZmJSbWM1VTdrWm1CYTh4R2ZJTjF5Qm1aZUhqMVFYOWVpS0lqLUVlODdlWGlYX0xzcy16WU9ES0JDNVRaZ3dyVUlRanR5SUcwS2F0N012SkdZRmpOSEpFNDRzNU3SAdQBQVVfeXFMUC15QlZQa0RqdGxGWUgtMEtnVFhuVl9JRGNaa0N6UWw1OXpyZHZORnBlWmtjc2FKVEI5Ry0tbzRYc2RCZGozdUx6c29aTEQ4NFk3SU5oRUxJM0ZtWmFMQ0tKV3p0VVBWWXdaUXFMdUhrNTFQT1o3NTNPQkFlQzMwVUVHMlZ6NzJpRVV5bVJGb2xEa3U0MllmcnpZRmlPR2tYS1RKSkxKaS1jbXBoZWxIdUpMU3d6d3FnbHA1S0NENGRPd3dMQ2M3UW85NThweW9rQXkydXA?oc=5",
   "nguon": "Tin nhanh chứng khoán",
-  "ngay": "2026-12-03T15:00:00+07:00",
-  "baocao": false
- },
- {
-  "nganh": "BĐS Khu công nghiệp",
-  "tieude": "Giá chung cư Hà Nội giảm mạnh thời điểm cuối năm: Cơ hội cho người mua ở thực",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0tWbkhiMGxxWmlLSTlDNG5xRWd3NXlUUFJjWnNTM3FtT2lHZk1kSWt2SHVZdHlZckJOUW83VFFuYzU2QjhCNmZ3a2c5Qm1fN2RhSS1QWVNYTUNjdnN2WTJBYjdQYUZTX3dQUjd5bTF0MjJGWmxYV0FkRXhkSkN6SnkxQkJHanNVNTFCQXp0Q3J3T3FfVDlKa1o2RVJkWmx0eDRvdlZicU42ZVRzUmx3azhUajZFZFNuRVlZ?oc=5",
-  "nguon": "Reatimes.vn",
   "ngay": "2026-12-03T15:00:00+07:00",
   "baocao": false
  },
@@ -6569,14 +6985,6 @@
  },
  {
   "nganh": "BĐS nhà ở",
-  "tieude": "Thêm cổ phiếu bất động sản rơi tự do ba phiên liên tiếp, một công ty chứng khoán nắm 14,5% vốn",
-  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV185MmFLUlZoTVUwTkh4X2ZGNGdpUUFVOEowSkZzMmE4R1A5UVZheTc5MFdzMy1manBCN1dneVBfeDZnR0VoakplakI1bkF3RXVTY3VUblBmelRDalVBTVBMbENWanhCVmx2UTFaY19zMGttaF84TzlRY1l3c1RyVTliSXUxY252RHhoSGNtdmE2bzNUOTFnVmpEOXI1QUJEV3VjTUdNQjVOeDJNUVpHUkhxWGl0R1djd29xRTVYNUNVcnpLemlCYndPQTRTUQ?oc=5",
-  "nguon": "VietnamBiz",
-  "ngay": "2026-12-03T15:00:00+07:00",
-  "baocao": false
- },
- {
-  "nganh": "BĐS nhà ở",
   "tieude": "Lãnh đạo DXG không mua hết lượng cổ phiếu đăng ký",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTFJESjNsdVRGNGFULWwxY0lEVm42VWRlNmg2Mm9WMWdvNjVwc2RVUFVjNXJVSEhJcWJOdFZnMWJyUkswaU5YQ1czR1RNNVJhRkw3TmZBNWp3eExuX1N1c3dTdjdGSUk1bDJNWFZBa1pKZFRaaEZaODBDVGxYYm1CLVBuaGlRbTNoSmQ4?oc=5",
   "nguon": "Mekong ASEAN",
@@ -6633,6 +7041,14 @@
  },
  {
   "nganh": "BĐS Khu công nghiệp",
+  "tieude": "Giá chung cư Hà Nội giảm mạnh thời điểm cuối năm: Cơ hội cho người mua ở thực",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0tWbkhiMGxxWmlLSTlDNG5xRWd3NXlUUFJjWnNTM3FtT2lHZk1kSWt2SHVZdHlZckJOUW83VFFuYzU2QjhCNmZ3a2c5Qm1fN2RhSS1QWVNYTUNjdnN2WTJBYjdQYUZTX3dQUjd5bTF0MjJGWmxYV0FkRXhkSkN6SnkxQkJHanNVNTFCQXp0Q3J3T3FfVDlKa1o2RVJkWmx0eDRvdlZicU42ZVRzUmx3azhUajZFZFNuRVlZ?oc=5",
+  "nguon": "Reatimes.vn",
+  "ngay": "2026-12-03T06:15:00+07:00",
+  "baocao": false
+ },
+ {
+  "nganh": "BĐS Khu công nghiệp",
   "tieude": "Tân Tạo sáp nhập hai dự án, phát triển Khu đô thị ECity Tân Đức quy mô hơn 522 ha",
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcWdhdFJLSWUxY3VycWhYWFJuY3RtWjRhcEkwZk5sLTdmd0huUVhDbDkwLS1SU0h2RFFrREpCaExRUzJQREFCNUZBVEMzYnEzVXdfd3dCYW41bUVkZFVFUjZXUUNJcGJ0UXV5SnZFdGhDVEl2WWJzeXFlS1k1aW0xNmdzMElYWmZVbGtpVXRvQmlJN2tqN0llLXJqQlZILVNJVEY1LXo4MW1yTTBsVktJaXlvNjdNVC1uVEt1bGZBUy1ldmM3SWVZ?oc=5",
   "nguon": "PetroTimes",
@@ -6653,14 +7069,6 @@
   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRVItUGh4OEl0R3VoajJiNmdLUzZ1Zkw5TUx2ZGxHbjh5OHh2bWZBd0NidjNzRDVXQ3BuaEpwWHpaSEJ3X2JMM1duQUsyWEUtbFN2TVk2UVI3djNnZEtlY2R0TDNwMEdyeVQyUnlULUc5UnBIR0F0djl2RGwwUldGRUhlSWZmRU5iQVhYVHFDQnVSLS1SS3pKSDNZS0RMYk9BdklSbEd5dGJiczQyNFd1TXlEaDI1TG9EdFprWjhQZ25lUXRyMHZBODBkeTYtY3BkR0tOQWdGUC1uYjlCVWlHNUZB?oc=5",
   "nguon": "Báo Pháp Luật Việt Nam",
   "ngay": "2026-12-02T16:00:40+07:00",
-  "baocao": false
- },
- {
-  "nganh": "BĐS Khu công nghiệp",
-  "tieude": "Nhóm quỹ Dragon Capital trở thành cổ đông lớn tại một doanh nghiệp bất động sản",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUFdDM1AtYWZ5bFhCZDZ5U3AtUTE0OENsYlltb0JNMGpQVW1heEV0U3NReVp0U2MzMS1Ib1V4XzBPUEFaaV92ejJDUlkyZ3J3TlJKdGttVDJLeFRCRGxDcmptRlpHOUdraFBFZ0hwMmhRY2g5Ykhib2VHS0s0d29TSnJQMmRTTE4tZnBCMF9lVG9td3hTd2N0Q2thNVo5OWltM0hkbnhON0FzQ29VRmItUHMwamV2ZldjcHJjcg?oc=5",
-  "nguon": "VietnamBiz",
-  "ngay": "2026-12-02T15:00:00+07:00",
   "baocao": false
  },
  {
